@@ -1,0 +1,4 @@
+.env
+*.log
+lb-janitor-log.md
+__pycache__/

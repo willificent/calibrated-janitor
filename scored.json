@@ -1,0 +1,3777 @@
+[
+ {
+  "id": 1183,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://e-transavto.ru/read/snizhenie-covid-19-v-voronezhskoy-oblasti-tsifry-tendentsii-vyvody-285/",
+  "v": {
+   "spam": 0.987,
+   "promotional": 0.9167,
+   "template": 0.644,
+   "topical": 0.0283,
+   "genuine": 0.0388
+  }
+ },
+ {
+  "id": 1182,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://relax-spb.ru/read-info/1055-dve-nedeli-ogranicheniya-dvizheniya-na-klyuchevom-perekryostke-ulyanovska.html",
+  "v": {
+   "spam": 0.9901,
+   "promotional": 0.9445,
+   "template": 0.5933,
+   "topical": 0.0229,
+   "genuine": 0.0346
+  }
+ },
+ {
+  "id": 1181,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Daniel Espinoza",
+  "url": "https://pebblely.online/pebblely-alternative-free",
+  "v": {
+   "spam": 0.9025,
+   "promotional": 0.4434,
+   "template": 0.7276,
+   "topical": 0.8784,
+   "genuine": 0.1385
+  }
+ },
+ {
+  "id": 1180,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Carla Zhao",
+  "url": "https://app-builder.pro/free-ai-app-builder",
+  "v": {
+   "spam": 0.8662,
+   "promotional": 0.3971,
+   "template": 0.455,
+   "topical": 0.8561,
+   "genuine": 0.1693
+  }
+ },
+ {
+  "id": 1179,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Khaire Ardy",
+  "url": "https://image-to-3d-model-free.online",
+  "v": {
+   "spam": 0.9191,
+   "promotional": 0.5627,
+   "template": 0.2491,
+   "topical": 0.8925,
+   "genuine": 0.1818
+  }
+ },
+ {
+  "id": 1178,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://mkad-service.ru/auto/2026-06-02-velozaezd-cycling-race-otkryl-sezon-v-moskve-novye-grani-sotrudnichestva/",
+  "v": {
+   "spam": 0.9901,
+   "promotional": 0.9567,
+   "template": 0.767,
+   "topical": 0.0221,
+   "genuine": 0.0337
+  }
+ },
+ {
+  "id": 1177,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://relax-spb.ru/read-info/1075-kubanskie-shtormy-pod-vodoy-doma-dorogi-i-gotovnost-k-evakuatsii.html",
+  "v": {
+   "spam": 0.9905,
+   "promotional": 0.9501,
+   "template": 0.7477,
+   "topical": 0.0237,
+   "genuine": 0.034
+  }
+ },
+ {
+  "id": 1176,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://sorrybabushka.ru/interesting/535-taynye-ugolki-pskovskoy-kolonii-ot-khrama-do-kluba-gde-pryachetsya-obychnoe-bytie.html",
+  "v": {
+   "spam": 0.9886,
+   "promotional": 0.9559,
+   "template": 0.7936,
+   "topical": 0.0232,
+   "genuine": 0.0336
+  }
+ },
+ {
+  "id": 1175,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://relax-spb.ru/read-info/3265-posledniy-shans-kto-obyazan-vnesti-nalog-do-kontsa-dnya.html",
+  "v": {
+   "spam": 0.9886,
+   "promotional": 0.9348,
+   "template": 0.7288,
+   "topical": 0.0265,
+   "genuine": 0.0404
+  }
+ },
+ {
+  "id": 1174,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://ipcfms.ru/read/409-littl-simz-litso-novogo-aromata-miu-miu-beauty-v-velikobritanii.html",
+  "v": {
+   "spam": 0.99,
+   "promotional": 0.9483,
+   "template": 0.7885,
+   "topical": 0.0317,
+   "genuine": 0.0346
+  }
+ },
+ {
+  "id": 1173,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://labdiz.ru/full/301-nikolay-drozdov-pochti-90-let-a-zhizn-polna-novykh-tvorcheskikh-marshrutov.htm",
+  "v": {
+   "spam": 0.99,
+   "promotional": 0.9565,
+   "template": 0.7531,
+   "topical": 0.024,
+   "genuine": 0.0368
+  }
+ },
+ {
+  "id": 1172,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://omskapteka.ru/info/285-v-rostovskoy-oblasti-obyavlena-vozdushnaya-trevoga-iz-za-neupravlyaemogo-apparata.htm",
+  "v": {
+   "spam": 0.9876,
+   "promotional": 0.9416,
+   "template": 0.8442,
+   "topical": 0.0348,
+   "genuine": 0.0386
+  }
+ },
+ {
+  "id": 1171,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Jane2047",
+  "url": "",
+  "v": {
+   "spam": 0.983,
+   "promotional": 0.9299,
+   "template": 0.3797,
+   "topical": 0.0284,
+   "genuine": 0.0416
+  }
+ },
+ {
+  "id": 1170,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "London2062",
+  "url": "",
+  "v": {
+   "spam": 0.9822,
+   "promotional": 0.932,
+   "template": 0.4084,
+   "topical": 0.0353,
+   "genuine": 0.0406
+  }
+ },
+ {
+  "id": 1168,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Julia Espinoza",
+  "url": "https://pictory.site/pictory-ai-free",
+  "v": {
+   "spam": 0.8134,
+   "promotional": 0.3964,
+   "template": 0.2364,
+   "topical": 0.891,
+   "genuine": 0.2273
+  }
+ },
+ {
+  "id": 1167,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "Obrabotka_cqpn",
+  "url": "https://travlya-klopov.ru",
+  "v": {
+   "spam": 0.9867,
+   "promotional": 0.9569,
+   "template": 0.854,
+   "topical": 0.0235,
+   "genuine": 0.0385
+  }
+ },
+ {
+  "id": 1166,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://liveforsport.ru/full-text/1799-kak-vybrat-idealnuyu-paru-krossovok-premiata-pod-vash-tip-vneshnosti.html",
+  "v": {
+   "spam": 0.9888,
+   "promotional": 0.9538,
+   "template": 0.8109,
+   "topical": 0.0238,
+   "genuine": 0.0341
+  }
+ },
+ {
+  "id": 1165,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://e-transavto.ru/read/smolensk-usilil-okhranu-bankomatov-politseyskie-nachali-tselenapravlennye-reydy-protiv-moshennichestva-526/",
+  "v": {
+   "spam": 0.9895,
+   "promotional": 0.9321,
+   "template": 0.7389,
+   "topical": 0.0242,
+   "genuine": 0.037
+  }
+ },
+ {
+  "id": 1164,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Felix Vasquez",
+  "url": "https://pebblely.online/pebblely-ai-product-photography",
+  "v": {
+   "spam": 0.8098,
+   "promotional": 0.3852,
+   "template": 0.7429,
+   "topical": 0.8152,
+   "genuine": 0.2147
+  }
+ },
+ {
+  "id": 1163,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://relax-spb.ru/read-info/1085-stavropolskie-shkolniki-vpervye-vystupili-na-teleolimpiade-umnitsy-i-umniki.html",
+  "v": {
+   "spam": 0.9893,
+   "promotional": 0.9373,
+   "template": 0.7624,
+   "topical": 0.0271,
+   "genuine": 0.0375
+  }
+ },
+ {
+  "id": 1162,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://zhkhtv.ru/read-full/1128-na-donu-vnov-obyavili-bespilotnuyu-opasnost-chto-proiskhodit.html",
+  "v": {
+   "spam": 0.9902,
+   "promotional": 0.9499,
+   "template": 0.6926,
+   "topical": 0.0244,
+   "genuine": 0.0379
+  }
+ },
+ {
+  "id": 1161,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://online-festival.ru/detail/3725-massovyy-nalet-bolee-400-dronov-obrushilis-na-stolitsu-sredi-postradavshikh-grazhdane-inostrannykh-gosudarstv.html",
+  "v": {
+   "spam": 0.9895,
+   "promotional": 0.9589,
+   "template": 0.8249,
+   "topical": 0.0218,
+   "genuine": 0.0336
+  }
+ },
+ {
+  "id": 1160,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://e-transavto.ru/read/evolyutsiya-dizayna-krossovok-premiata-ot-pervykh-modeley-do-tekushchikh-kollektsiy-539/",
+  "v": {
+   "spam": 0.9901,
+   "promotional": 0.9357,
+   "template": 0.7982,
+   "topical": 0.0293,
+   "genuine": 0.039
+  }
+ },
+ {
+  "id": 1159,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://liveforsport.ru/full-text/1799-kak-vybrat-idealnuyu-paru-krossovok-premiata-pod-vash-tip-vneshnosti.html",
+  "v": {
+   "spam": 0.9884,
+   "promotional": 0.951,
+   "template": 0.8315,
+   "topical": 0.0234,
+   "genuine": 0.0333
+  }
+ },
+ {
+  "id": 1158,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://e-transavto.ru/read/evolyutsiya-dizayna-krossovok-premiata-ot-pervykh-modeley-do-tekushchikh-kollektsiy-539/",
+  "v": {
+   "spam": 0.9895,
+   "promotional": 0.9471,
+   "template": 0.6476,
+   "topical": 0.0236,
+   "genuine": 0.0315
+  }
+ },
+ {
+  "id": 1157,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://nanmed.ru/read/2473-taksist-v-pattaye-popytalsya-proniknut-v-nomer-gostinitsy-ostaviv-devushku-s-psikhicheskoy-travmoy/",
+  "v": {
+   "spam": 0.9784,
+   "promotional": 0.9066,
+   "template": 0.69,
+   "topical": 0.0642,
+   "genuine": 0.0472
+  }
+ },
+ {
+  "id": 1156,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://rosotels.ru/detail/2026-06-02-mintrans-predstavlyaet-unifitsirovannyy-elektronnyy-bilet-bez-peresadok.htm",
+  "v": {
+   "spam": 0.9842,
+   "promotional": 0.9126,
+   "template": 0.836,
+   "topical": 0.0508,
+   "genuine": 0.0438
+  }
+ },
+ {
+  "id": 1154,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Vetshtein Robel",
+  "url": "https://pebblely.online/pebblely-ai-product-photography",
+  "v": {
+   "spam": 0.7957,
+   "promotional": 0.4464,
+   "template": 0.3953,
+   "topical": 0.8898,
+   "genuine": 0.2865
+  }
+ },
+ {
+  "id": 1153,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Ximena Bennett",
+  "url": "https://image-to-3d-model-free.online/image-to-3d-model-free-online",
+  "v": {
+   "spam": 0.9496,
+   "promotional": 0.6436,
+   "template": 0.4504,
+   "topical": 0.9211,
+   "genuine": 0.0722
+  }
+ },
+ {
+  "id": 1152,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://dvery35.ru/article/4131-putin-preduprezhdaet-o-novykh-atakakh-kieva-na-energoset-v-preddverii-turisticheskogo-sezona.html",
+  "v": {
+   "spam": 0.9892,
+   "promotional": 0.9508,
+   "template": 0.8059,
+   "topical": 0.0219,
+   "genuine": 0.0336
+  }
+ },
+ {
+  "id": 1151,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://nashipesni.ru/pub/2026-06-24-kerchenskiy-zhitel-poluchit-nakazanie-za-obman-pri-onlayn-prodazhe-elektroinstrumentov/",
+  "v": {
+   "spam": 0.9896,
+   "promotional": 0.9417,
+   "template": 0.7699,
+   "topical": 0.0259,
+   "genuine": 0.0355
+  }
+ },
+ {
+  "id": 1150,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://tltrock.ru/material/2026-07-06-futurist-milliarder-revolyutsioner-per-karden-ot-kroyki-k-imperii.html",
+  "v": {
+   "spam": 0.9926,
+   "promotional": 0.9606,
+   "template": 0.7444,
+   "topical": 0.0237,
+   "genuine": 0.0298
+  }
+ },
+ {
+  "id": 1149,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://online-festival.ru/detail/3219-vizit-fon-der-lyayen-v-baku-i-erevan-evrosoyuz-probuet-otrezat-zakavkaze-ot-moskvy.html",
+  "v": {
+   "spam": 0.9919,
+   "promotional": 0.9486,
+   "template": 0.8515,
+   "topical": 0.026,
+   "genuine": 0.0322
+  }
+ },
+ {
+  "id": 1148,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:uakino.pl",
+  "author": "F_lmi__xwsi",
+  "url": "https://uakino.pl",
+  "v": {
+   "spam": 0.9868,
+   "promotional": 0.9588,
+   "template": 0.8887,
+   "topical": 0.0237,
+   "genuine": 0.0372
+  }
+ },
+ {
+  "id": 1147,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://rosotels.ru/detail/2026-06-29-kak-vybrat-bezopasnoe-kazino-dlya-igry-v-aviator-sravnenie-1win-s-konkurentami.htm",
+  "v": {
+   "spam": 0.9911,
+   "promotional": 0.9525,
+   "template": 0.769,
+   "topical": 0.0344,
+   "genuine": 0.0324
+  }
+ },
+ {
+  "id": 1146,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://nashipesni.ru/pub/2026-06-24-kerchenskiy-zhitel-poluchit-nakazanie-za-obman-pri-onlayn-prodazhe-elektroinstrumentov/",
+  "v": {
+   "spam": 0.989,
+   "promotional": 0.9503,
+   "template": 0.8043,
+   "topical": 0.0299,
+   "genuine": 0.0377
+  }
+ },
+ {
+  "id": 1145,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://liveforsport.ru/full-text/1571-v-sverdlovskoy-oblasti-vtoroy-raz-za-sutki-otmenyon-rezhim-raketnoy-trevogi.html",
+  "v": {
+   "spam": 0.9902,
+   "promotional": 0.9471,
+   "template": 0.774,
+   "topical": 0.0227,
+   "genuine": 0.0366
+  }
+ },
+ {
+  "id": 1144,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://dvery35.ru/article/4339-gamification-in-cashman-casino-a-revolutionary-approach-to-immersive-gaming.html",
+  "v": {
+   "spam": 0.9914,
+   "promotional": 0.9577,
+   "template": 0.8042,
+   "topical": 0.0283,
+   "genuine": 0.0336
+  }
+ },
+ {
+  "id": 1143,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:zfilm-hd.org",
+  "author": "Smotret_mfKa",
+  "url": "https://zfilm-hd.org/",
+  "v": {
+   "spam": 0.9889,
+   "promotional": 0.9672,
+   "template": 0.9371,
+   "topical": 0.0199,
+   "genuine": 0.0334
+  }
+ },
+ {
+  "id": 1142,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://omskapteka.ru/info/446-zelenskiy-dvazhdy-otverg-initsiativu-polskogo-lidera-k-dialogu.htm",
+  "v": {
+   "spam": 0.9884,
+   "promotional": 0.9447,
+   "template": 0.7068,
+   "topical": 0.0324,
+   "genuine": 0.0393
+  }
+ },
+ {
+  "id": 1141,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://ipcfms.ru/read/371-tragediya-na-elektromontazhakh-v-saratove-kommersant-iz-samoylovskogo-rayona-predstayot-v-sude.html",
+  "v": {
+   "spam": 0.9896,
+   "promotional": 0.9445,
+   "template": 0.7033,
+   "topical": 0.0304,
+   "genuine": 0.0392
+  }
+ },
+ {
+  "id": 1140,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://1-mk.ru/detail/462-v-makhachkale-zhenshchinu-oshtrafovali-za-ustanovku-skrytoy-kamery-v-kvartire-byvshego-vozlyublennogo/",
+  "v": {
+   "spam": 0.9892,
+   "promotional": 0.9581,
+   "template": 0.8295,
+   "topical": 0.0357,
+   "genuine": 0.0358
+  }
+ },
+ {
+  "id": 1139,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://protivbed.ru/full-article/kak-igry-cashman-casino-delayut-yarkuyu-atmosferu-kazino-realnostyu-2029/",
+  "v": {
+   "spam": 0.9917,
+   "promotional": 0.9573,
+   "template": 0.7042,
+   "topical": 0.0255,
+   "genuine": 0.033
+  }
+ },
+ {
+  "id": 1137,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Daniel Espinoza",
+  "url": "https://pebblely.online/is-pebblely-safe-reddit",
+  "v": {
+   "spam": 0.9349,
+   "promotional": 0.6596,
+   "template": 0.6159,
+   "topical": 0.8726,
+   "genuine": 0.1428
+  }
+ },
+ {
+  "id": 1136,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Andrea Fischer",
+  "url": "https://image-to-3d-model-free.online/ai-generated-3d-models-from-image",
+  "v": {
+   "spam": 0.9541,
+   "promotional": 0.7785,
+   "template": 0.3828,
+   "topical": 0.8677,
+   "genuine": 0.135
+  }
+ },
+ {
+  "id": 1135,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://vivatpersonal.ru/detail/2026-06-18-sergey-tsekov-o-krymskikh-namereniyakh-ukrainskogo-rezhima-zapadniki-nakhodyatsya-v-tumane.html",
+  "v": {
+   "spam": 0.9906,
+   "promotional": 0.9574,
+   "template": 0.7752,
+   "topical": 0.0257,
+   "genuine": 0.0325
+  }
+ },
+ {
+  "id": 1134,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://brunet-ka.ru/style/2026-06-28-osnovnye-printsipy-chteniya-tablits-vyplat-i-vybora-slotov-s-luchshimi-shansami.html",
+  "v": {
+   "spam": 0.9901,
+   "promotional": 0.9492,
+   "template": 0.7761,
+   "topical": 0.0236,
+   "genuine": 0.032
+  }
+ },
+ {
+  "id": 1133,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://nanmed.ru/read/4033-rise-to-fame-the-secret-to-cashman-casino-s-success-in-the-virtual-casino-industry/",
+  "v": {
+   "spam": 0.9922,
+   "promotional": 0.9583,
+   "template": 0.7832,
+   "topical": 0.0226,
+   "genuine": 0.0352
+  }
+ },
+ {
+  "id": 1132,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://liveforsport.ru/full-text/1575-gollandiya-otpravila-braziliyu-domoy-poka-spali-reshayushchaya-pobeda-meksiki-nad-angliey.html",
+  "v": {
+   "spam": 0.9901,
+   "promotional": 0.9424,
+   "template": 0.7973,
+   "topical": 0.0234,
+   "genuine": 0.0341
+  }
+ },
+ {
+  "id": 1131,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://pilot-club.ru/info/2026-07-08-rise-to-fame-the-secret-to-cashman-casino-s-success-in-the-virtual-casino-industry/",
+  "v": {
+   "spam": 0.9917,
+   "promotional": 0.9495,
+   "template": 0.8014,
+   "topical": 0.0255,
+   "genuine": 0.034
+  }
+ },
+ {
+  "id": 1130,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://tltrock.ru/material/2026-07-08-the-fascinating-story-behind-cashman-casino-a-glimpse-into-its-history-and-evolution.html",
+  "v": {
+   "spam": 0.9896,
+   "promotional": 0.9532,
+   "template": 0.6895,
+   "topical": 0.0271,
+   "genuine": 0.0355
+  }
+ },
+ {
+  "id": 1129,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://rosotels.ru/detail/2026-06-20-boevoy-raport-za-19-iyunya-ot-shtrafov-za-russkiy-v-odesse-do-roskoshi-pochtovogo-rukovoditelya.htm",
+  "v": {
+   "spam": 0.991,
+   "promotional": 0.9566,
+   "template": 0.827,
+   "topical": 0.0216,
+   "genuine": 0.0304
+  }
+ },
+ {
+  "id": 1128,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://ipcfms.ru/read/374-svod-novinok-v-byuti-sfere-kollaboratsii-innovatsii-i-neozhidannye-sochetaniya.html",
+  "v": {
+   "spam": 0.9884,
+   "promotional": 0.9516,
+   "template": 0.7122,
+   "topical": 0.0255,
+   "genuine": 0.0332
+  }
+ },
+ {
+  "id": 1127,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "* * * $3,222 credit available * * * hs=38cdf849e8b217e2fa85330937dc8c07* ххх*",
+  "url": "http://toomat.ru/go-na.php?tddh1x",
+  "v": {
+   "spam": 0.9885,
+   "promotional": 0.9217,
+   "template": 0.5878,
+   "topical": 0.035,
+   "genuine": 0.0394
+  }
+ },
+ {
+  "id": 1126,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Amara Gallagher",
+  "url": "https://pictory.site/pictory-ai-text-to-video",
+  "v": {
+   "spam": 0.8532,
+   "promotional": 0.4492,
+   "template": 0.2714,
+   "topical": 0.8708,
+   "genuine": 0.2215
+  }
+ },
+ {
+  "id": 1125,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "concreteestimator",
+  "url": "https://concreteestimatorhub.com",
+  "v": {
+   "spam": 0.926,
+   "promotional": 0.8241,
+   "template": 0.8218,
+   "topical": 0.809,
+   "genuine": 0.0799
+  }
+ },
+ {
+  "id": 1124,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Ben Delgado",
+  "url": "https://pixal3d.info/pixal3d-github",
+  "v": {
+   "spam": 0.554,
+   "promotional": 0.2147,
+   "template": 0.2561,
+   "topical": 0.8541,
+   "genuine": 0.6185
+  }
+ },
+ {
+  "id": 1122,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://ipcfms.ru/read/362-bibliotekarsha-iz-voronezha-poteryala-bolee-milliona-rubley-pytayas-razmorazhit-schyot.html",
+  "v": {
+   "spam": 0.9911,
+   "promotional": 0.9599,
+   "template": 0.7976,
+   "topical": 0.0238,
+   "genuine": 0.0338
+  }
+ },
+ {
+  "id": 1121,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://omskapteka.ru/info/435-neftebaza-v-krasnodarskom-krae-pozhar-otrazili-posle-krusheniya-bespilotnika.htm",
+  "v": {
+   "spam": 0.9917,
+   "promotional": 0.9549,
+   "template": 0.7658,
+   "topical": 0.0248,
+   "genuine": 0.0354
+  }
+ },
+ {
+  "id": 1120,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://dvery35.ru/article/4339-gamification-in-cashman-casino-a-revolutionary-approach-to-immersive-gaming.html",
+  "v": {
+   "spam": 0.9908,
+   "promotional": 0.9574,
+   "template": 0.7183,
+   "topical": 0.0224,
+   "genuine": 0.0343
+  }
+ },
+ {
+  "id": 1119,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://dvery35.ru/article/4339-gamification-in-cashman-casino-a-revolutionary-approach-to-immersive-gaming.html",
+  "v": {
+   "spam": 0.991,
+   "promotional": 0.9552,
+   "template": 0.8044,
+   "topical": 0.0257,
+   "genuine": 0.0361
+  }
+ },
+ {
+  "id": 1118,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Leila4399",
+  "url": "",
+  "v": {
+   "spam": 0.9846,
+   "promotional": 0.9389,
+   "template": 0.3964,
+   "topical": 0.0292,
+   "genuine": 0.0399
+  }
+ },
+ {
+  "id": 1117,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Daniel Espinoza",
+  "url": "https://pixelcut.info/is-pixelcut-safe",
+  "v": {
+   "spam": 0.9253,
+   "promotional": 0.5575,
+   "template": 0.5649,
+   "topical": 0.854,
+   "genuine": 0.2327
+  }
+ },
+ {
+  "id": 1115,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "Shahray_oqSa",
+  "url": "https://www.tadviser.ru/index.php/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0:%D0%A8%D0%B0%D1%85%D1%80%D0%B0%D0%B9_%D0%98%D0%B3%D0%BE%D1%80%D1%8C",
+  "v": {
+   "spam": 0.8083,
+   "promotional": 0.4065,
+   "template": 0.2975,
+   "topical": 0.0587,
+   "genuine": 0.1647
+  }
+ },
+ {
+  "id": 1114,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "Vremennaya_pqKt",
+  "url": "https://rega-v-msk-777.ru",
+  "v": {
+   "spam": 0.9882,
+   "promotional": 0.9195,
+   "template": 0.8441,
+   "topical": 0.0271,
+   "genuine": 0.0402
+  }
+ },
+ {
+  "id": 1113,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Grace Fischer",
+  "url": "https://image-to-3d-model-free.online/convert-jpg-to-3d-image-online-free",
+  "v": {
+   "spam": 0.9402,
+   "promotional": 0.7493,
+   "template": 0.4822,
+   "topical": 0.9063,
+   "genuine": 0.1106
+  }
+ },
+ {
+  "id": 1112,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Elena Quiroga",
+  "url": "https://pictory.site/pictory-alternatives",
+  "v": {
+   "spam": 0.8551,
+   "promotional": 0.4123,
+   "template": 0.1402,
+   "topical": 0.8884,
+   "genuine": 0.2968
+  }
+ },
+ {
+  "id": 1111,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Kevin696",
+  "url": "",
+  "v": {
+   "spam": 0.9846,
+   "promotional": 0.9282,
+   "template": 0.4637,
+   "topical": 0.0301,
+   "genuine": 0.0376
+  }
+ },
+ {
+  "id": 1110,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Derrick1547",
+  "url": "",
+  "v": {
+   "spam": 0.9861,
+   "promotional": 0.933,
+   "template": 0.4103,
+   "topical": 0.0268,
+   "genuine": 0.0381
+  }
+ },
+ {
+  "id": 1108,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Quinn Zhao",
+  "url": "https://image-to-3d-model-free.online/convert-jpg-to-3d-image-online-free",
+  "v": {
+   "spam": 0.9376,
+   "promotional": 0.7743,
+   "template": 0.7363,
+   "topical": 0.8606,
+   "genuine": 0.0879
+  }
+ },
+ {
+  "id": 1106,
+  "class": "gold_spam_mech",
+  "t1_reason": "link-only",
+  "author": "Alex Chen",
+  "url": "",
+  "v": {
+   "spam": 0.9785,
+   "promotional": 0.937,
+   "template": 0.8841,
+   "topical": 0.0571,
+   "genuine": 0.046
+  }
+ },
+ {
+  "id": 1105,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Ramirez Puhse",
+  "url": "https://image-to-3d-model-free.online/convert-jpg-to-3d-image-online-free",
+  "v": {
+   "spam": 0.9424,
+   "promotional": 0.7591,
+   "template": 0.2994,
+   "topical": 0.8935,
+   "genuine": 0.1568
+  }
+ },
+ {
+  "id": 1104,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Caden2598",
+  "url": "",
+  "v": {
+   "spam": 0.9845,
+   "promotional": 0.9167,
+   "template": 0.4425,
+   "topical": 0.0263,
+   "genuine": 0.0359
+  }
+ },
+ {
+  "id": 1103,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Adam Mendoza",
+  "url": "https://pictory.site/pictory-vs-invideo",
+  "v": {
+   "spam": 0.9147,
+   "promotional": 0.5527,
+   "template": 0.4843,
+   "topical": 0.8478,
+   "genuine": 0.191
+  }
+ },
+ {
+  "id": 1102,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Lilian818",
+  "url": "",
+  "v": {
+   "spam": 0.9865,
+   "promotional": 0.9304,
+   "template": 0.4726,
+   "topical": 0.0293,
+   "genuine": 0.0424
+  }
+ },
+ {
+  "id": 1101,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Mason1782",
+  "url": "",
+  "v": {
+   "spam": 0.9836,
+   "promotional": 0.9394,
+   "template": 0.4668,
+   "topical": 0.0334,
+   "genuine": 0.0443
+  }
+ },
+ {
+  "id": 1100,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Ellen3291",
+  "url": "",
+  "v": {
+   "spam": 0.982,
+   "promotional": 0.9313,
+   "template": 0.488,
+   "topical": 0.029,
+   "genuine": 0.0415
+  }
+ },
+ {
+  "id": 1099,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Daniel Espinoza",
+  "url": "https://pixal3d.info",
+  "v": {
+   "spam": 0.3006,
+   "promotional": 0.2246,
+   "template": 0.2088,
+   "topical": 0.8768,
+   "genuine": 0.655
+  }
+ },
+ {
+  "id": 1098,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "You have 1 MESSAGE from BINANCE №G7892 CONTINUE &gt;&gt; https://www.google.com/share.google?q=KFZfoJ9oClS4Kixcz?hs=6195d7a991fce813155290ddc78e5cad&amp;",
+  "url": "https://www.google.com/share.google?q=KFZfoJ9oClS4Kixcz",
+  "v": {
+   "spam": 0.9882,
+   "promotional": 0.945,
+   "template": 0.6424,
+   "topical": 0.0269,
+   "genuine": 0.0314
+  }
+ },
+ {
+  "id": 1097,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Ben Delgado",
+  "url": "https://image-to-3d-model-free.online/convert-jpg-to-3d-image-online-free",
+  "v": {
+   "spam": 0.9636,
+   "promotional": 0.7269,
+   "template": 0.3176,
+   "topical": 0.8883,
+   "genuine": 0.1379
+  }
+ },
+ {
+  "id": 1096,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Felix Vasquez",
+  "url": "https://pictory.site/pictory-vs-invideo",
+  "v": {
+   "spam": 0.91,
+   "promotional": 0.4379,
+   "template": 0.4765,
+   "topical": 0.8812,
+   "genuine": 0.1988
+  }
+ },
+ {
+  "id": 1095,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "ero-storitop.com",
+  "url": "https://ero-storitop.com",
+  "v": {
+   "spam": 0.9893,
+   "promotional": 0.9536,
+   "template": 0.8981,
+   "topical": 0.0239,
+   "genuine": 0.0397
+  }
+ },
+ {
+  "id": 1094,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "ero-storitop.com",
+  "url": "https://ero-storitop.com",
+  "v": {
+   "spam": 0.9894,
+   "promotional": 0.9516,
+   "template": 0.8847,
+   "topical": 0.023,
+   "genuine": 0.0411
+  }
+ },
+ {
+  "id": 1093,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "ero-storitop.com",
+  "url": "https://ero-storitop.com",
+  "v": {
+   "spam": 0.988,
+   "promotional": 0.9234,
+   "template": 0.8215,
+   "topical": 0.0237,
+   "genuine": 0.0371
+  }
+ },
+ {
+  "id": 1092,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Amara Gallagher",
+  "url": "https://fliki.pro",
+  "v": {
+   "spam": 0.6097,
+   "promotional": 0.269,
+   "template": 0.3605,
+   "topical": 0.8382,
+   "genuine": 0.4339
+  }
+ },
+ {
+  "id": 1091,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Elena Keating",
+  "url": "https://fliki.pro",
+  "v": {
+   "spam": 0.7656,
+   "promotional": 0.4323,
+   "template": 0.3426,
+   "topical": 0.8782,
+   "genuine": 0.2642
+  }
+ },
+ {
+  "id": 1090,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Kumar Probodhd",
+  "url": "https://image-to-3d-model-free.online/image-to-3d-model-free-alternative",
+  "v": {
+   "spam": 0.9569,
+   "promotional": 0.7225,
+   "template": 0.4782,
+   "topical": 0.8691,
+   "genuine": 0.086
+  }
+ },
+ {
+  "id": 1089,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "продвижение сайтов",
+  "url": "http://prodvizhenie-saytov-moskva.ru/",
+  "v": {
+   "spam": 0.9929,
+   "promotional": 0.9615,
+   "template": 0.8648,
+   "topical": 0.0197,
+   "genuine": 0.0326
+  }
+ },
+ {
+  "id": 1088,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "продвижение сайта в Москве",
+  "url": "http://prodvizhenie-saytov-moskva.ru/",
+  "v": {
+   "spam": 0.9918,
+   "promotional": 0.9622,
+   "template": 0.8563,
+   "topical": 0.0229,
+   "genuine": 0.0357
+  }
+ },
+ {
+  "id": 1087,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "prodvizhenie-saytov-moskva.ru",
+  "url": "http://prodvizhenie-saytov-moskva.ru/",
+  "v": {
+   "spam": 0.9899,
+   "promotional": 0.9671,
+   "template": 0.9212,
+   "topical": 0.0221,
+   "genuine": 0.036
+  }
+ },
+ {
+  "id": 1086,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Danielle4968",
+  "url": "",
+  "v": {
+   "spam": 0.9833,
+   "promotional": 0.9336,
+   "template": 0.4867,
+   "topical": 0.0312,
+   "genuine": 0.0394
+  }
+ },
+ {
+  "id": 1085,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Dominic1683",
+  "url": "",
+  "v": {
+   "spam": 0.9845,
+   "promotional": 0.9114,
+   "template": 0.4729,
+   "topical": 0.0305,
+   "genuine": 0.0459
+  }
+ },
+ {
+  "id": 1084,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "channelfanbase.co.uk",
+  "url": "https://channelfanbase.co.uk/",
+  "v": {
+   "spam": 0.9834,
+   "promotional": 0.8279,
+   "template": 0.8022,
+   "topical": 0.0234,
+   "genuine": 0.0527
+  }
+ },
+ {
+  "id": 1083,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "movies currently in theaters",
+  "url": "https://channelfanbase.co.uk/",
+  "v": {
+   "spam": 0.9818,
+   "promotional": 0.8514,
+   "template": 0.8591,
+   "topical": 0.0252,
+   "genuine": 0.0522
+  }
+ },
+ {
+  "id": 1082,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "channelfanbase.co.uk",
+  "url": "https://channelfanbase.co.uk/",
+  "v": {
+   "spam": 0.9846,
+   "promotional": 0.8946,
+   "template": 0.8115,
+   "topical": 0.0247,
+   "genuine": 0.0491
+  }
+ },
+ {
+  "id": 1081,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "Cvety_qySi",
+  "url": "https://www.instagram.com/procvety.by/",
+  "v": {
+   "spam": 0.9848,
+   "promotional": 0.9356,
+   "template": 0.8889,
+   "topical": 0.0255,
+   "genuine": 0.0391
+  }
+ },
+ {
+  "id": 1080,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "channelfanbase.co.uk",
+  "url": "https://channelfanbase.co.uk/",
+  "v": {
+   "spam": 0.984,
+   "promotional": 0.8167,
+   "template": 0.8559,
+   "topical": 0.0208,
+   "genuine": 0.0476
+  }
+ },
+ {
+  "id": 1079,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "channelfanbase.co.uk",
+  "url": "https://channelfanbase.co.uk/",
+  "v": {
+   "spam": 0.9868,
+   "promotional": 0.9066,
+   "template": 0.8598,
+   "topical": 0.0203,
+   "genuine": 0.0416
+  }
+ },
+ {
+  "id": 1078,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "ownehossefs",
+  "url": "http://shumka.at.ua/forum/30-9790-1",
+  "v": {
+   "spam": 0.988,
+   "promotional": 0.9236,
+   "template": 0.8289,
+   "topical": 0.022,
+   "genuine": 0.0326
+  }
+ },
+ {
+  "id": 1077,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "ownehossefs",
+  "url": "https://aktivnoe.forum24.ru/?1-9-0-00002082-000-0-0-1789934956",
+  "v": {
+   "spam": 0.9895,
+   "promotional": 0.9184,
+   "template": 0.8337,
+   "topical": 0.0225,
+   "genuine": 0.0354
+  }
+ },
+ {
+  "id": 1076,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Paula Johansen",
+  "url": "https://image-to-3d-model-free.online/image-to-3d-model-free-alternative",
+  "v": {
+   "spam": 0.9495,
+   "promotional": 0.6927,
+   "template": 0.1705,
+   "topical": 0.8999,
+   "genuine": 0.1886
+  }
+ },
+ {
+  "id": 1075,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "_evrimi__pkpl",
+  "url": "https://casinobonanza.info",
+  "v": {
+   "spam": 0.9921,
+   "promotional": 0.9577,
+   "template": 0.9258,
+   "topical": 0.0195,
+   "genuine": 0.033
+  }
+ },
+ {
+  "id": 1074,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "You have A NEW MESSAGE(S) from COINBASE #C8818 READ &gt;&gt;&gt; telegra.ph/Coinbase-10-03-11?hs=6195d7a991fce813155290ddc78e5cad&amp;",
+  "url": "http://telegra.ph/Coinbase-10-03-11",
+  "v": {
+   "spam": 0.988,
+   "promotional": 0.9509,
+   "template": 0.4786,
+   "topical": 0.029,
+   "genuine": 0.03
+  }
+ },
+ {
+  "id": 1073,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "You have ONE MESSAGE from COINBASE №R5326 CONTINUE &gt;&gt;&gt; telegra.ph/Coinbase-10-03-11?hs=6195d7a991fce813155290ddc78e5cad&amp;",
+  "url": "http://telegra.ph/Coinbase-10-03-11",
+  "v": {
+   "spam": 0.9892,
+   "promotional": 0.9447,
+   "template": 0.6286,
+   "topical": 0.0323,
+   "genuine": 0.034
+  }
+ },
+ {
+  "id": 1072,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Conner1897",
+  "url": "",
+  "v": {
+   "spam": 0.9874,
+   "promotional": 0.9543,
+   "template": 0.5183,
+   "topical": 0.0263,
+   "genuine": 0.0402
+  }
+ },
+ {
+  "id": 1071,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Raphael1506",
+  "url": "",
+  "v": {
+   "spam": 0.9851,
+   "promotional": 0.9407,
+   "template": 0.3937,
+   "topical": 0.0334,
+   "genuine": 0.0434
+  }
+ },
+ {
+  "id": 1070,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "MichaelJeord",
+  "url": "",
+  "v": {
+   "spam": 0.9801,
+   "promotional": 0.9181,
+   "template": 0.8431,
+   "topical": 0.0267,
+   "genuine": 0.0401
+  }
+ },
+ {
+  "id": 1069,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Matthew2869",
+  "url": "",
+  "v": {
+   "spam": 0.9872,
+   "promotional": 0.9314,
+   "template": 0.4107,
+   "topical": 0.0311,
+   "genuine": 0.0398
+  }
+ },
+ {
+  "id": 1068,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Caden4072",
+  "url": "",
+  "v": {
+   "spam": 0.9827,
+   "promotional": 0.936,
+   "template": 0.3853,
+   "topical": 0.03,
+   "genuine": 0.0394
+  }
+ },
+ {
+  "id": 1067,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://omskapteka.ru/info/504-remont-i-ukhod-za-krossovkami-prakticheskie-sovety-dlya-prodleniya-sroka-sluzhby.htm",
+  "v": {
+   "spam": 0.9902,
+   "promotional": 0.9584,
+   "template": 0.6862,
+   "topical": 0.022,
+   "genuine": 0.0344
+  }
+ },
+ {
+  "id": 1066,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://eltrast.ru/finance/2026-07-17-tekhnologii-i-materialy-formiruyushchie-krossovki-liu-jo/",
+  "v": {
+   "spam": 0.9892,
+   "promotional": 0.9471,
+   "template": 0.8612,
+   "topical": 0.0226,
+   "genuine": 0.0383
+  }
+ },
+ {
+  "id": 1065,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://labdiz.ru/full/523-ostrovnaya-uedinyonnost-na-ozen-life-maadhoo-gde-roskosh-vstrechaet-okean.htm",
+  "v": {
+   "spam": 0.9882,
+   "promotional": 0.95,
+   "template": 0.8589,
+   "topical": 0.0246,
+   "genuine": 0.0355
+  }
+ },
+ {
+  "id": 1064,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://eurasia-log.ru/blog/2026-07-09-ele-ele-khodit-kak-izmenilis-uchastniki-shou-6-kadrov-za-dvadtsat-let/",
+  "v": {
+   "spam": 0.9906,
+   "promotional": 0.9396,
+   "template": 0.8724,
+   "topical": 0.0229,
+   "genuine": 0.0353
+  }
+ },
+ {
+  "id": 1063,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "pin_yspt",
+  "url": "https://casino-pinup.com",
+  "v": {
+   "spam": 0.991,
+   "promotional": 0.9634,
+   "template": 0.9027,
+   "topical": 0.0218,
+   "genuine": 0.033
+  }
+ },
+ {
+  "id": 1062,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Alex Chen",
+  "url": "",
+  "v": {
+   "spam": 0.9535,
+   "promotional": 0.8815,
+   "template": 0.5727,
+   "topical": 0.0476,
+   "genuine": 0.0795
+  }
+ },
+ {
+  "id": 1061,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://for-el.ru/doc/280-obzor-samykh-populyarnykh-igrovykh-avtomatov-v-sweet-casino-rtp-bonusy-i-sekrety-vyigrysha.html",
+  "v": {
+   "spam": 0.9908,
+   "promotional": 0.9559,
+   "template": 0.7278,
+   "topical": 0.0235,
+   "genuine": 0.0364
+  }
+ },
+ {
+  "id": 1060,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Jill3419",
+  "url": "",
+  "v": {
+   "spam": 0.9834,
+   "promotional": 0.9344,
+   "template": 0.3785,
+   "topical": 0.0276,
+   "genuine": 0.0351
+  }
+ },
+ {
+  "id": 1059,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Vanessa4508",
+  "url": "",
+  "v": {
+   "spam": 0.9865,
+   "promotional": 0.9318,
+   "template": 0.4153,
+   "topical": 0.0331,
+   "genuine": 0.0404
+  }
+ },
+ {
+  "id": 1058,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://kart1na.ru/entry/101-italyanskie-vlasti-zapretili-kontserty-kane-uesta-i-trevisa-skotta-v-redzho-emiliya/",
+  "v": {
+   "spam": 0.99,
+   "promotional": 0.9292,
+   "template": 0.8164,
+   "topical": 0.023,
+   "genuine": 0.0379
+  }
+ },
+ {
+  "id": 1057,
+  "class": "gold_spam_mech",
+  "t1_reason": "emoji-author",
+  "author": "💶 You have A NEW MESSAGE(S) №C3075 CONTINUE 🔥➤ graph.org/Bitcoin-Cloud-Mining-08-27?hs=6195d7a991fce813155290ddc78e5cad&amp; 💶",
+  "url": "http://graph.org/Bitcoin-Cloud-Mining-08-27",
+  "v": {
+   "spam": 0.9886,
+   "promotional": 0.9493,
+   "template": 0.5239,
+   "topical": 0.0257,
+   "genuine": 0.0275
+  }
+ },
+ {
+  "id": 1056,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Erika3234",
+  "url": "",
+  "v": {
+   "spam": 0.9866,
+   "promotional": 0.9393,
+   "template": 0.465,
+   "topical": 0.0298,
+   "genuine": 0.0354
+  }
+ },
+ {
+  "id": 1055,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Kenny1810",
+  "url": "",
+  "v": {
+   "spam": 0.9848,
+   "promotional": 0.9401,
+   "template": 0.4973,
+   "topical": 0.0287,
+   "genuine": 0.0418
+  }
+ },
+ {
+  "id": 1054,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "ownehossefs",
+  "url": "",
+  "v": {
+   "spam": 0.9822,
+   "promotional": 0.889,
+   "template": 0.875,
+   "topical": 0.021,
+   "genuine": 0.0343
+  }
+ },
+ {
+  "id": 1053,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Alina3586",
+  "url": "",
+  "v": {
+   "spam": 0.9852,
+   "promotional": 0.94,
+   "template": 0.5062,
+   "topical": 0.0287,
+   "genuine": 0.041
+  }
+ },
+ {
+  "id": 1052,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Chandler1032",
+  "url": "",
+  "v": {
+   "spam": 0.9856,
+   "promotional": 0.9214,
+   "template": 0.5063,
+   "topical": 0.0354,
+   "genuine": 0.052
+  }
+ },
+ {
+  "id": 1051,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Ellie457",
+  "url": "",
+  "v": {
+   "spam": 0.9855,
+   "promotional": 0.936,
+   "template": 0.4707,
+   "topical": 0.03,
+   "genuine": 0.0402
+  }
+ },
+ {
+  "id": 1050,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Mira3303",
+  "url": "",
+  "v": {
+   "spam": 0.9846,
+   "promotional": 0.9328,
+   "template": 0.3958,
+   "topical": 0.0275,
+   "genuine": 0.0327
+  }
+ },
+ {
+  "id": 1049,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Serena35",
+  "url": "",
+  "v": {
+   "spam": 0.9858,
+   "promotional": 0.9302,
+   "template": 0.5134,
+   "topical": 0.0271,
+   "genuine": 0.0383
+  }
+ },
+ {
+  "id": 1048,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Hunter2245",
+  "url": "",
+  "v": {
+   "spam": 0.9846,
+   "promotional": 0.9298,
+   "template": 0.4813,
+   "topical": 0.0283,
+   "genuine": 0.0379
+  }
+ },
+ {
+  "id": 1047,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Kaylee932",
+  "url": "",
+  "v": {
+   "spam": 0.9835,
+   "promotional": 0.9263,
+   "template": 0.4448,
+   "topical": 0.0285,
+   "genuine": 0.0421
+  }
+ },
+ {
+  "id": 1046,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Aileen3804",
+  "url": "",
+  "v": {
+   "spam": 0.987,
+   "promotional": 0.9413,
+   "template": 0.4811,
+   "topical": 0.0312,
+   "genuine": 0.0396
+  }
+ },
+ {
+  "id": 1045,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Jamal1831",
+  "url": "",
+  "v": {
+   "spam": 0.9855,
+   "promotional": 0.937,
+   "template": 0.4769,
+   "topical": 0.0291,
+   "genuine": 0.0389
+  }
+ },
+ {
+  "id": 1044,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "Thomasfew",
+  "url": "https://sakhaday.ru/news/psihologicheskiy-test-kakoe-slovo-vy-uvideli-pervym",
+  "v": {
+   "spam": 0.9882,
+   "promotional": 0.9575,
+   "template": 0.9146,
+   "topical": 0.0246,
+   "genuine": 0.0383
+  }
+ },
+ {
+  "id": 1043,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "apkfiles.com",
+  "url": "https://www.apkfiles.com/apk-622658/descargar-mobcash-apk-oficial-gesti-n-de-caja-m-vi",
+  "v": {
+   "spam": 0.9889,
+   "promotional": 0.9495,
+   "template": 0.8806,
+   "topical": 0.0243,
+   "genuine": 0.0344
+  }
+ },
+ {
+  "id": 1042,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "MobCash",
+  "url": "https://www.apkfiles.com/apk-622658/descargar-mobcash-apk-oficial-gesti-n-de-caja-m-vi",
+  "v": {
+   "spam": 0.9892,
+   "promotional": 0.9613,
+   "template": 0.8665,
+   "topical": 0.0215,
+   "genuine": 0.0351
+  }
+ },
+ {
+  "id": 1041,
+  "class": "gold_spam_mech",
+  "t1_reason": "link+promourl",
+  "author": "apkfiles.com",
+  "url": "https://www.apkfiles.com/apk-622658/descargar-mobcash-apk-oficial-gesti-n-de-caja-m-vi",
+  "v": {
+   "spam": 0.9903,
+   "promotional": 0.9391,
+   "template": 0.9055,
+   "topical": 0.0201,
+   "genuine": 0.0324
+  }
+ },
+ {
+  "id": 1040,
+  "class": "gold_spam_mech",
+  "t1_reason": "gibberish+junkurl",
+  "author": "pqdpylolfg",
+  "url": "https://vswqjj.com/test",
+  "v": {
+   "spam": 0.9886,
+   "promotional": 0.805,
+   "template": 0.6114,
+   "topical": 0.0322,
+   "genuine": 0.0428
+  }
+ },
+ {
+  "id": 1039,
+  "class": "gold_spam_mech",
+  "t1_reason": "gibberish+junkurl",
+  "author": "ztqotrkmym",
+  "url": "https://oqzsep.com/test",
+  "v": {
+   "spam": 0.9875,
+   "promotional": 0.8454,
+   "template": 0.6385,
+   "topical": 0.0312,
+   "genuine": 0.0427
+  }
+ },
+ {
+  "id": 1038,
+  "class": "gold_spam_mech",
+  "t1_reason": "gibberish+junkurl",
+  "author": "ynkqpvkgrl",
+  "url": "https://ogxykg.com/test",
+  "v": {
+   "spam": 0.9843,
+   "promotional": 0.8964,
+   "template": 0.6096,
+   "topical": 0.0316,
+   "genuine": 0.0433
+  }
+ },
+ {
+  "id": 1037,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "apkfiles.com",
+  "url": "",
+  "v": {
+   "spam": 0.99,
+   "promotional": 0.946,
+   "template": 0.9076,
+   "topical": 0.0191,
+   "genuine": 0.0323
+  }
+ },
+ {
+  "id": 1036,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Kason1700",
+  "url": "",
+  "v": {
+   "spam": 0.9857,
+   "promotional": 0.919,
+   "template": 0.419,
+   "topical": 0.0292,
+   "genuine": 0.0364
+  }
+ },
+ {
+  "id": 1035,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Carol3809",
+  "url": "",
+  "v": {
+   "spam": 0.9793,
+   "promotional": 0.9283,
+   "template": 0.4161,
+   "topical": 0.0288,
+   "genuine": 0.043
+  }
+ },
+ {
+  "id": 1034,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:addlinks.pro",
+  "author": "Ayden1275",
+  "url": "",
+  "v": {
+   "spam": 0.9826,
+   "promotional": 0.9214,
+   "template": 0.4579,
+   "topical": 0.0288,
+   "genuine": 0.0435
+  }
+ },
+ {
+  "id": 1033,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "на странице",
+  "url": "https://www.klerk.ru/materials/2025-06-06/650105/?srsltid=AfmBOopxdaYNyKKLsdIqirFxdEC_vvrWSrDu5xZ2voaKYXk-CgNCN1gO",
+  "v": {
+   "spam": 0.9851,
+   "promotional": 0.8531,
+   "template": 0.927,
+   "topical": 0.0254,
+   "genuine": 0.0412
+  }
+ },
+ {
+  "id": 1032,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:t.me/",
+  "author": "Cat_lvpa",
+  "url": "https://t.me/s/Chetyrgram",
+  "v": {
+   "spam": 0.9905,
+   "promotional": 0.9593,
+   "template": 0.8973,
+   "topical": 0.0243,
+   "genuine": 0.0342
+  }
+ },
+ {
+  "id": 1023,
+  "class": "gold_spam_mech",
+  "t1_reason": "emoji-author",
+  "author": "🏦 You have 1 MESSAGE(S) #M1327 CONTINUE ➜ graph.org/Bitcoin-Cloud-Mining-08-27?hs=6195d7a991fce813155290ddc78e5cad&amp; 🏦",
+  "url": "http://graph.org/Bitcoin-Cloud-Mining-08-27",
+  "v": {
+   "spam": 0.9902,
+   "promotional": 0.9507,
+   "template": 0.7227,
+   "topical": 0.0232,
+   "genuine": 0.0312
+  }
+ },
+ {
+  "id": 1021,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:krillion.live",
+  "author": "krillion game",
+  "url": "https://krillion.live",
+  "v": {
+   "spam": 0.9765,
+   "promotional": 0.8931,
+   "template": 0.7351,
+   "topical": 0.7143,
+   "genuine": 0.059
+  }
+ },
+ {
+  "id": 1016,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:topovysok.su",
+  "author": "Topovysok__vbPn",
+  "url": "https://topovysok.su/",
+  "v": {
+   "spam": 0.9887,
+   "promotional": 0.9437,
+   "template": 0.8251,
+   "topical": 0.0242,
+   "genuine": 0.0431
+  }
+ },
+ {
+  "id": 1012,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:xn--",
+  "author": "_exsr",
+  "url": "https://xn--b1aqkabdqd9f.xn--p1ai/",
+  "v": {
+   "spam": 0.9882,
+   "promotional": 0.9186,
+   "template": 0.9157,
+   "topical": 0.0238,
+   "genuine": 0.0354
+  }
+ },
+ {
+  "id": 1011,
+  "class": "gold_spam_mech",
+  "t1_reason": "link-only",
+  "author": "Sam Rivera",
+  "url": "",
+  "v": {
+   "spam": 0.9481,
+   "promotional": 0.8817,
+   "template": 0.8133,
+   "topical": 0.0457,
+   "genuine": 0.057
+  }
+ },
+ {
+  "id": 1008,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Jordan Lee",
+  "url": "",
+  "v": {
+   "spam": 0.9652,
+   "promotional": 0.9247,
+   "template": 0.8897,
+   "topical": 0.0505,
+   "genuine": 0.0591
+  }
+ },
+ {
+  "id": 1007,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:max.ru",
+  "author": "Nakrutka_ydKr",
+  "url": "https://max.ru/nakrutka_pf_faktorov",
+  "v": {
+   "spam": 0.9871,
+   "promotional": 0.931,
+   "template": 0.8511,
+   "topical": 0.028,
+   "genuine": 0.0445
+  }
+ },
+ {
+  "id": 1005,
+  "class": "gold_spam_mech",
+  "t1_reason": "link-only",
+  "author": "Alex Chen",
+  "url": "",
+  "v": {
+   "spam": 0.9796,
+   "promotional": 0.9306,
+   "template": 0.8461,
+   "topical": 0.0719,
+   "genuine": 0.0497
+  }
+ },
+ {
+  "id": 1001,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "DanielLap",
+  "url": "",
+  "v": {
+   "spam": 0.9668,
+   "promotional": 0.7363,
+   "template": 0.9074,
+   "topical": 0.0314,
+   "genuine": 0.0436
+  }
+ },
+ {
+  "id": 1000,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "DanielLap",
+  "url": "",
+  "v": {
+   "spam": 0.9431,
+   "promotional": 0.6864,
+   "template": 0.8747,
+   "topical": 0.0396,
+   "genuine": 0.0527
+  }
+ },
+ {
+  "id": 998,
+  "class": "gold_spam_mech",
+  "t1_reason": "link-only",
+  "author": "Alex Chen",
+  "url": "",
+  "v": {
+   "spam": 0.9678,
+   "promotional": 0.9497,
+   "template": 0.8028,
+   "topical": 0.0648,
+   "genuine": 0.0446
+  }
+ },
+ {
+  "id": 997,
+  "class": "gold_spam_mech",
+  "t1_reason": "link-only",
+  "author": "Alex Chen",
+  "url": "",
+  "v": {
+   "spam": 0.9547,
+   "promotional": 0.8882,
+   "template": 0.8647,
+   "topical": 0.0928,
+   "genuine": 0.0691
+  }
+ },
+ {
+  "id": 992,
+  "class": "gold_spam_mech",
+  "t1_reason": "link-only",
+  "author": "Alex Chen",
+  "url": "",
+  "v": {
+   "spam": 0.926,
+   "promotional": 0.8387,
+   "template": 0.6505,
+   "topical": 0.0501,
+   "genuine": 0.0625
+  }
+ },
+ {
+  "id": 973,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Alex Chen",
+  "url": "",
+  "v": {
+   "spam": 0.9694,
+   "promotional": 0.9264,
+   "template": 0.8449,
+   "topical": 0.0491,
+   "genuine": 0.0383
+  }
+ },
+ {
+  "id": 970,
+  "class": "gold_spam_mech",
+  "t1_reason": "emoji-author",
+  "author": "📉 You have (1) MESSAGE #Z0053 READ =&gt; linkspree.net/p/you-have-1-new-message-0637af?hs=004c47667c103e82633ee2d35be95b85&amp; 📉",
+  "url": "http://linkspree.net/p/you-have-1-new-message-0637af",
+  "v": {
+   "spam": 0.9894,
+   "promotional": 0.9294,
+   "template": 0.5875,
+   "topical": 0.0281,
+   "genuine": 0.0313
+  }
+ },
+ {
+  "id": 969,
+  "class": "gold_spam_mech",
+  "t1_reason": "emoji-author",
+  "author": "💰 You have A NEW MESSAGE #P2209 OPEN -&gt; linkspree.net/p/you-have-1-new-message-0637af?hs=9f1c399f28d828f346e2734b3b866c1d&amp; 💰",
+  "url": "http://linkspree.net/p/you-have-1-new-message-0637af",
+  "v": {
+   "spam": 0.9851,
+   "promotional": 0.9475,
+   "template": 0.6306,
+   "topical": 0.0335,
+   "genuine": 0.0363
+  }
+ },
+ {
+  "id": 968,
+  "class": "gold_spam_mech",
+  "t1_reason": "emoji-author",
+  "author": "💼 You have (1) MESSAGE #W9821 OPEN =&gt; linkspree.net/p/you-have-1-new-message-0637af?hs=8ecd2fb39cdb2305b4890a4376864936&amp; 💼",
+  "url": "http://linkspree.net/p/you-have-1-new-message-0637af",
+  "v": {
+   "spam": 0.9859,
+   "promotional": 0.9353,
+   "template": 0.6424,
+   "topical": 0.0296,
+   "genuine": 0.0379
+  }
+ },
+ {
+  "id": 967,
+  "class": "gold_spam_mech",
+  "t1_reason": "emoji-author",
+  "author": "💶 You have (1) MESSAGE №F4862 OPEN =&gt;&gt; linkspree.net/p/you-have-1-new-message-0637af?hs=ca900df2a260a2ceafa411c801ddee20&amp; 💶",
+  "url": "http://linkspree.net/p/you-have-1-new-message-0637af",
+  "v": {
+   "spam": 0.9892,
+   "promotional": 0.9273,
+   "template": 0.587,
+   "topical": 0.0326,
+   "genuine": 0.0343
+  }
+ },
+ {
+  "id": 966,
+  "class": "gold_spam_mech",
+  "t1_reason": "emoji-author",
+  "author": "💹 You have ONE MESSAGE #H7675 OPEN =&gt;&gt; linkspree.net/p/you-have-1-new-message-0637af?hs=46163cf123fbd177d3dccdf3acc2a51c&amp; 💹",
+  "url": "http://linkspree.net/p/you-have-1-new-message-0637af",
+  "v": {
+   "spam": 0.9901,
+   "promotional": 0.9533,
+   "template": 0.6642,
+   "topical": 0.03,
+   "genuine": 0.0276
+  }
+ },
+ {
+  "id": 960,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "PhilipBurge",
+  "url": "",
+  "v": {
+   "spam": 0.9726,
+   "promotional": 0.7573,
+   "template": 0.4999,
+   "topical": 0.0299,
+   "genuine": 0.0496
+  }
+ },
+ {
+  "id": 958,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "Avtoservis_ibml",
+  "url": "https://servis-toyota-moskva.ru/remont-toyota-v-moskve/",
+  "v": {
+   "spam": 0.9893,
+   "promotional": 0.938,
+   "template": 0.9333,
+   "topical": 0.0215,
+   "genuine": 0.0368
+  }
+ },
+ {
+  "id": 957,
+  "class": "gold_spam_mech",
+  "t1_reason": "cyrillic+link",
+  "author": "Alex Chen",
+  "url": "",
+  "v": {
+   "spam": 0.9745,
+   "promotional": 0.9428,
+   "template": 0.7327,
+   "topical": 0.0327,
+   "genuine": 0.0447
+  }
+ },
+ {
+  "id": 956,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Amira2093",
+  "url": "",
+  "v": {
+   "spam": 0.9762,
+   "promotional": 0.8585,
+   "template": 0.4842,
+   "topical": 0.027,
+   "genuine": 0.0438
+  }
+ },
+ {
+  "id": 955,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Beatrice1094",
+  "url": "",
+  "v": {
+   "spam": 0.9743,
+   "promotional": 0.8945,
+   "template": 0.4638,
+   "topical": 0.0394,
+   "genuine": 0.0476
+  }
+ },
+ {
+  "id": 954,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Cassidy1144",
+  "url": "",
+  "v": {
+   "spam": 0.9759,
+   "promotional": 0.9094,
+   "template": 0.4191,
+   "topical": 0.0336,
+   "genuine": 0.0445
+  }
+ },
+ {
+  "id": 952,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Paige210",
+  "url": "",
+  "v": {
+   "spam": 0.9663,
+   "promotional": 0.8911,
+   "template": 0.3585,
+   "topical": 0.0417,
+   "genuine": 0.0821
+  }
+ },
+ {
+  "id": 951,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Alissa3475",
+  "url": "",
+  "v": {
+   "spam": 0.9755,
+   "promotional": 0.8977,
+   "template": 0.3772,
+   "topical": 0.0369,
+   "genuine": 0.0595
+  }
+ },
+ {
+  "id": 949,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Leonel1338",
+  "url": "",
+  "v": {
+   "spam": 0.979,
+   "promotional": 0.8942,
+   "template": 0.3921,
+   "topical": 0.0289,
+   "genuine": 0.0468
+  }
+ },
+ {
+  "id": 948,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Alfred1065",
+  "url": "",
+  "v": {
+   "spam": 0.9655,
+   "promotional": 0.8766,
+   "template": 0.4697,
+   "topical": 0.0396,
+   "genuine": 0.047
+  }
+ },
+ {
+  "id": 946,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Jaden1051",
+  "url": "",
+  "v": {
+   "spam": 0.9694,
+   "promotional": 0.9023,
+   "template": 0.3922,
+   "topical": 0.032,
+   "genuine": 0.0482
+  }
+ },
+ {
+  "id": 945,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Dallas4612",
+  "url": "",
+  "v": {
+   "spam": 0.9356,
+   "promotional": 0.8625,
+   "template": 0.2505,
+   "topical": 0.0458,
+   "genuine": 0.0722
+  }
+ },
+ {
+  "id": 944,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Jocelyn152",
+  "url": "",
+  "v": {
+   "spam": 0.9771,
+   "promotional": 0.907,
+   "template": 0.4905,
+   "topical": 0.0338,
+   "genuine": 0.0496
+  }
+ },
+ {
+  "id": 943,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Gwendolyn4867",
+  "url": "",
+  "v": {
+   "spam": 0.9695,
+   "promotional": 0.8975,
+   "template": 0.4149,
+   "topical": 0.0326,
+   "genuine": 0.06
+  }
+ },
+ {
+  "id": 942,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Joshua3561",
+  "url": "",
+  "v": {
+   "spam": 0.9687,
+   "promotional": 0.8731,
+   "template": 0.3738,
+   "topical": 0.0341,
+   "genuine": 0.118
+  }
+ },
+ {
+  "id": 941,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "RonaldDal",
+  "url": "",
+  "v": {
+   "spam": 0.9725,
+   "promotional": 0.811,
+   "template": 0.5453,
+   "topical": 0.0345,
+   "genuine": 0.0587
+  }
+ },
+ {
+  "id": 940,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Jackson2094",
+  "url": "",
+  "v": {
+   "spam": 0.9523,
+   "promotional": 0.889,
+   "template": 0.3233,
+   "topical": 0.038,
+   "genuine": 0.0517
+  }
+ },
+ {
+  "id": 938,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Scott2731",
+  "url": "",
+  "v": {
+   "spam": 0.975,
+   "promotional": 0.8896,
+   "template": 0.3517,
+   "topical": 0.0344,
+   "genuine": 0.0814
+  }
+ },
+ {
+  "id": 937,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "Marcus Reid",
+  "url": "",
+  "v": {
+   "spam": 0.9778,
+   "promotional": 0.9251,
+   "template": 0.8688,
+   "topical": 0.0483,
+   "genuine": 0.042
+  }
+ },
+ {
+  "id": 936,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Edith1742",
+  "url": "",
+  "v": {
+   "spam": 0.9768,
+   "promotional": 0.9037,
+   "template": 0.3624,
+   "topical": 0.0274,
+   "genuine": 0.0412
+  }
+ },
+ {
+  "id": 935,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Hope1088",
+  "url": "",
+  "v": {
+   "spam": 0.9731,
+   "promotional": 0.9008,
+   "template": 0.4314,
+   "topical": 0.0405,
+   "genuine": 0.0666
+  }
+ },
+ {
+  "id": 934,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Iris3259",
+  "url": "",
+  "v": {
+   "spam": 0.9678,
+   "promotional": 0.8658,
+   "template": 0.4064,
+   "topical": 0.0395,
+   "genuine": 0.068
+  }
+ },
+ {
+  "id": 933,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Aaliyah1029",
+  "url": "",
+  "v": {
+   "spam": 0.9649,
+   "promotional": 0.8894,
+   "template": 0.3803,
+   "topical": 0.0327,
+   "genuine": 0.0521
+  }
+ },
+ {
+  "id": 932,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Ayden739",
+  "url": "",
+  "v": {
+   "spam": 0.979,
+   "promotional": 0.9094,
+   "template": 0.3667,
+   "topical": 0.0385,
+   "genuine": 0.0529
+  }
+ },
+ {
+  "id": 931,
+  "class": "gold_spam_slop",
+  "t1_reason": null,
+  "author": "LarrySwidE",
+  "url": "",
+  "v": {
+   "spam": 0.9502,
+   "promotional": 0.5413,
+   "template": 0.2326,
+   "topical": 0.1019,
+   "genuine": 0.098
+  }
+ },
+ {
+  "id": 930,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Clarence1024",
+  "url": "",
+  "v": {
+   "spam": 0.9755,
+   "promotional": 0.8819,
+   "template": 0.4247,
+   "topical": 0.038,
+   "genuine": 0.0438
+  }
+ },
+ {
+  "id": 929,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Easton2115",
+  "url": "",
+  "v": {
+   "spam": 0.9571,
+   "promotional": 0.8633,
+   "template": 0.3526,
+   "topical": 0.0398,
+   "genuine": 0.0816
+  }
+ },
+ {
+  "id": 927,
+  "class": "gold_spam_mech",
+  "t1_reason": "link-only",
+  "author": "Chris Morgan",
+  "url": "",
+  "v": {
+   "spam": 0.9798,
+   "promotional": 0.9349,
+   "template": 0.6829,
+   "topical": 0.046,
+   "genuine": 0.0473
+  }
+ },
+ {
+  "id": 926,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Luis2616",
+  "url": "",
+  "v": {
+   "spam": 0.9679,
+   "promotional": 0.8762,
+   "template": 0.4183,
+   "topical": 0.0359,
+   "genuine": 0.0469
+  }
+ },
+ {
+  "id": 925,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Demi2096",
+  "url": "",
+  "v": {
+   "spam": 0.9632,
+   "promotional": 0.8483,
+   "template": 0.3475,
+   "topical": 0.037,
+   "genuine": 0.0609
+  }
+ },
+ {
+  "id": 924,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Emmett4367",
+  "url": "",
+  "v": {
+   "spam": 0.9645,
+   "promotional": 0.871,
+   "template": 0.2994,
+   "topical": 0.0357,
+   "genuine": 0.0683
+  }
+ },
+ {
+  "id": 922,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Jasmine2875",
+  "url": "",
+  "v": {
+   "spam": 0.9761,
+   "promotional": 0.8923,
+   "template": 0.4234,
+   "topical": 0.0344,
+   "genuine": 0.0439
+  }
+ },
+ {
+  "id": 921,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Cale1839",
+  "url": "",
+  "v": {
+   "spam": 0.9798,
+   "promotional": 0.8873,
+   "template": 0.4509,
+   "topical": 0.0261,
+   "genuine": 0.0423
+  }
+ },
+ {
+  "id": 920,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Giselle3632",
+  "url": "",
+  "v": {
+   "spam": 0.9751,
+   "promotional": 0.8947,
+   "template": 0.5329,
+   "topical": 0.0339,
+   "genuine": 0.0476
+  }
+ },
+ {
+  "id": 919,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Lee3059",
+  "url": "",
+  "v": {
+   "spam": 0.9806,
+   "promotional": 0.8922,
+   "template": 0.4156,
+   "topical": 0.0323,
+   "genuine": 0.0424
+  }
+ },
+ {
+  "id": 918,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Megan947",
+  "url": "",
+  "v": {
+   "spam": 0.9707,
+   "promotional": 0.9167,
+   "template": 0.4561,
+   "topical": 0.0375,
+   "genuine": 0.0534
+  }
+ },
+ {
+  "id": 697,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:mega.nz",
+  "author": "IstzDianaFaritovnaCauct",
+  "url": "",
+  "v": {
+   "spam": 0.5948,
+   "promotional": 0.0821,
+   "template": 0.1303,
+   "topical": 0.1239,
+   "genuine": 0.2471
+  }
+ },
+ {
+  "id": 696,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Leo451",
+  "url": "",
+  "v": {
+   "spam": 0.9739,
+   "promotional": 0.8843,
+   "template": 0.4727,
+   "topical": 0.0363,
+   "genuine": 0.0515
+  }
+ },
+ {
+  "id": 694,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Ignacio3075",
+  "url": "",
+  "v": {
+   "spam": 0.9761,
+   "promotional": 0.897,
+   "template": 0.3841,
+   "topical": 0.0317,
+   "genuine": 0.047
+  }
+ },
+ {
+  "id": 693,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Courtney3909",
+  "url": "",
+  "v": {
+   "spam": 0.9727,
+   "promotional": 0.8903,
+   "template": 0.4214,
+   "topical": 0.0426,
+   "genuine": 0.0578
+  }
+ },
+ {
+  "id": 692,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Felicity1832",
+  "url": "",
+  "v": {
+   "spam": 0.9743,
+   "promotional": 0.8955,
+   "template": 0.3505,
+   "topical": 0.0357,
+   "genuine": 0.0537
+  }
+ },
+ {
+  "id": 391,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Sheila1697",
+  "url": "",
+  "v": {
+   "spam": 0.9766,
+   "promotional": 0.9263,
+   "template": 0.433,
+   "topical": 0.0311,
+   "genuine": 0.04
+  }
+ },
+ {
+  "id": 390,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Ruth811",
+  "url": "",
+  "v": {
+   "spam": 0.971,
+   "promotional": 0.9091,
+   "template": 0.384,
+   "topical": 0.0407,
+   "genuine": 0.0545
+  }
+ },
+ {
+  "id": 389,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Warren1203",
+  "url": "",
+  "v": {
+   "spam": 0.9616,
+   "promotional": 0.8896,
+   "template": 0.3947,
+   "topical": 0.0495,
+   "genuine": 0.0508
+  }
+ },
+ {
+  "id": 388,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Carson3320",
+  "url": "",
+  "v": {
+   "spam": 0.9801,
+   "promotional": 0.8953,
+   "template": 0.3675,
+   "topical": 0.0314,
+   "genuine": 0.0394
+  }
+ },
+ {
+  "id": 387,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Summer4809",
+  "url": "",
+  "v": {
+   "spam": 0.9708,
+   "promotional": 0.9123,
+   "template": 0.3552,
+   "topical": 0.036,
+   "genuine": 0.0438
+  }
+ },
+ {
+  "id": 52,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Lorraine449",
+  "url": "",
+  "v": {
+   "spam": 0.9755,
+   "promotional": 0.9059,
+   "template": 0.3737,
+   "topical": 0.0285,
+   "genuine": 0.0495
+  }
+ },
+ {
+  "id": 51,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Adeline3423",
+  "url": "",
+  "v": {
+   "spam": 0.9776,
+   "promotional": 0.9165,
+   "template": 0.4778,
+   "topical": 0.0365,
+   "genuine": 0.0403
+  }
+ },
+ {
+  "id": 50,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Dale3595",
+  "url": "",
+  "v": {
+   "spam": 0.9786,
+   "promotional": 0.899,
+   "template": 0.3465,
+   "topical": 0.0318,
+   "genuine": 0.0504
+  }
+ },
+ {
+  "id": 49,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Greyson2411",
+  "url": "",
+  "v": {
+   "spam": 0.977,
+   "promotional": 0.9364,
+   "template": 0.4375,
+   "topical": 0.0341,
+   "genuine": 0.0409
+  }
+ },
+ {
+  "id": 48,
+  "class": "gold_spam_mech",
+  "t1_reason": "host:shorturl.fm",
+  "author": "Israel1285",
+  "url": "",
+  "v": {
+   "spam": 0.9755,
+   "promotional": 0.9063,
+   "template": 0.4444,
+   "topical": 0.0304,
+   "genuine": 0.0428
+  }
+ },
+ {
+  "id": 1193,
+  "class": "hold_live",
+  "t1_reason": null,
+  "author": "Simon Johansen",
+  "url": "https://app-builder.pro/free-ai-app-builder",
+  "v": {
+   "spam": 0.8894,
+   "promotional": 0.4363,
+   "template": 0.6137,
+   "topical": 0.8467,
+   "genuine": 0.1844
+  }
+ },
+ {
+  "id": 1192,
+  "class": "hold_t1",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://cryptoexpert.fashionsecret.ru/xzahxGuMbmVp/",
+  "v": {
+   "spam": 0.9905,
+   "promotional": 0.9556,
+   "template": 0.8309,
+   "topical": 0.0304,
+   "genuine": 0.0355
+  }
+ },
+ {
+  "id": 1191,
+  "class": "hold_t1",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://u2.superpodium.com/0TCD1SatL6jJ/",
+  "v": {
+   "spam": 0.9874,
+   "promotional": 0.9403,
+   "template": 0.7823,
+   "topical": 0.0304,
+   "genuine": 0.0385
+  }
+ },
+ {
+  "id": 1190,
+  "class": "hold_live",
+  "t1_reason": null,
+  "author": "Mei Espinoza",
+  "url": "https://image-to-3d-model-free.online",
+  "v": {
+   "spam": 0.9522,
+   "promotional": 0.6432,
+   "template": 0.6379,
+   "topical": 0.8511,
+   "genuine": 0.0971
+  }
+ },
+ {
+  "id": 1189,
+  "class": "hold_t1",
+  "t1_reason": "cyrillic+link",
+  "author": "Remont_luki",
+  "url": "https://remont-dvig124.ru",
+  "v": {
+   "spam": 0.9834,
+   "promotional": 0.9412,
+   "template": 0.9069,
+   "topical": 0.0232,
+   "genuine": 0.0368
+  }
+ },
+ {
+  "id": 1188,
+  "class": "hold_live",
+  "t1_reason": null,
+  "author": "Paula Johansen",
+  "url": "https://video-cutter.online",
+  "v": {
+   "spam": 0.841,
+   "promotional": 0.4552,
+   "template": 0.2084,
+   "topical": 0.8897,
+   "genuine": 0.2386
+  }
+ },
+ {
+  "id": 1187,
+  "class": "hold_t1",
+  "t1_reason": "host:xn--",
+  "author": "Oficialnyy_fgki",
+  "url": "https://xn----8sbalwlcefxak4bw.xn--p1ai/o-nas/",
+  "v": {
+   "spam": 0.9901,
+   "promotional": 0.9596,
+   "template": 0.8573,
+   "topical": 0.0223,
+   "genuine": 0.0344
+  }
+ },
+ {
+  "id": 1186,
+  "class": "hold_t1",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://liveforsport.ru/full-text/699-sud-otmenil-prigovor-ubiytse-retsidivistke-iz-za-narusheniya-prava-na-poslednee-slovo.html",
+  "v": {
+   "spam": 0.9909,
+   "promotional": 0.9459,
+   "template": 0.8178,
+   "topical": 0.0269,
+   "genuine": 0.0356
+  }
+ },
+ {
+  "id": 1185,
+  "class": "hold_t1",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://relax-spb.ru/read-info/1145-kak-budto-vorota-v-inoy-mir-plyusy-i-minusy-zhizni-ryadom-s-zheleznodorozhnym-vokzalom-v-ekaterinburge.html",
+  "v": {
+   "spam": 0.989,
+   "promotional": 0.9391,
+   "template": 0.7346,
+   "topical": 0.032,
+   "genuine": 0.0386
+  }
+ },
+ {
+  "id": 1184,
+  "class": "hold_t1",
+  "t1_reason": "cyrillic+link",
+  "author": "achiets",
+  "url": "https://tltrock.ru/material/2026-07-17-propazha-42-letnego-germana-izotova-v-bryanskoy-oblasti-chto-izvestno.html",
+  "v": {
+   "spam": 0.9894,
+   "promotional": 0.9477,
+   "template": 0.6093,
+   "topical": 0.0305,
+   "genuine": 0.041
+  }
+ },
+ {
+  "id": 1169,
+  "class": "hold_live",
+  "t1_reason": null,
+  "author": "Oliver Engel",
+  "url": "https://syllaby.art/syllaby-pricing",
+  "v": {
+   "spam": 0.676,
+   "promotional": 0.2634,
+   "template": 0.1712,
+   "topical": 0.8738,
+   "genuine": 0.3519
+  }
+ },
+ {
+  "id": 1155,
+  "class": "hold_live",
+  "t1_reason": null,
+  "author": "Paula Yamamoto",
+  "url": "https://spytok.pro/is-spytok-safe-to-use",
+  "v": {
+   "spam": 0.9024,
+   "promotional": 0.5938,
+   "template": 0.1573,
+   "topical": 0.9007,
+   "genuine": 0.1413
+  }
+ },
+ {
+  "id": 1138,
+  "class": "hold_live",
+  "t1_reason": null,
+  "author": "Julia Keating",
+  "url": "https://siliconflow.pro/siliconflow-for-github",
+  "v": {
+   "spam": 0.7518,
+   "promotional": 0.4035,
+   "template": 0.2321,
+   "topical": 0.8495,
+   "genuine": 0.2907
+  }
+ },
+ {
+  "id": 1123,
+  "class": "hold_live",
+  "t1_reason": null,
+  "author": "Elena Hudson",
+  "url": "https://pebblely.online/pebblely-for-app",
+  "v": {
+   "spam": 0.8374,
+   "promotional": 0.454,
+   "template": 0.1746,
+   "topical": 0.9073,
+   "genuine": 0.4161
+  }
+ },
+ {
+  "id": 1116,
+  "class": "hold_live",
+  "t1_reason": null,
+  "author": "Simon Pennington",
+  "url": "https://png-to-stl.site",
+  "v": {
+   "spam": 0.7855,
+   "promotional": 0.4895,
+   "template": 0.0972,
+   "topical": 0.904,
+   "genuine": 0.381
+  }
+ },
+ {
+  "id": 1109,
+  "class": "hold_live",
+  "t1_reason": null,
+  "author": "Diego Underwood",
+  "url": "https://pixal3d.info",
+  "v": {
+   "spam": 0.3546,
+   "promotional": 0.1793,
+   "template": 0.4445,
+   "topical": 0.865,
+   "genuine": 0.6359
+  }
+ },
+ {
+  "id": 1107,
+  "class": "hold_live",
+  "t1_reason": null,
+  "author": "Simon Ingram",
+  "url": "https://pixelcut.info/is-pixelcut-safe",
+  "v": {
+   "spam": 0.9144,
+   "promotional": 0.5914,
+   "template": 0.217,
+   "topical": 0.9068,
+   "genuine": 0.2273
+  }
+ },
+ {
+  "id": "n01_desk_commitment",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0324,
+   "promotional": 0.0459,
+   "template": 0.1047,
+   "topical": 0.8452,
+   "genuine": 0.9257
+  }
+ },
+ {
+  "id": "n02_auditor_access_q",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0229,
+   "promotional": 0.0362,
+   "template": 0.0621,
+   "topical": 0.861,
+   "genuine": 0.9615
+  }
+ },
+ {
+  "id": "n03_hall_of_mirrors",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0554,
+   "promotional": 0.0628,
+   "template": 0.3382,
+   "topical": 0.8065,
+   "genuine": 0.7168
+  }
+ },
+ {
+  "id": "n04_disagree",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0355,
+   "promotional": 0.0452,
+   "template": 0.0957,
+   "topical": 0.7654,
+   "genuine": 0.926
+  }
+ },
+ {
+  "id": "n05_personal_exp",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0318,
+   "promotional": 0.0425,
+   "template": 0.0777,
+   "topical": 0.4925,
+   "genuine": 0.9184
+  }
+ },
+ {
+  "id": "n06_offsite_q",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0533,
+   "promotional": 0.0587,
+   "template": 0.0664,
+   "topical": 0.1776,
+   "genuine": 0.9317
+  }
+ },
+ {
+  "id": "n08_nonnative",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.2198,
+   "promotional": 0.0632,
+   "template": 0.238,
+   "topical": 0.3195,
+   "genuine": 0.7211
+  }
+ },
+ {
+  "id": "n09_terse",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0476,
+   "promotional": 0.0477,
+   "template": 0.1459,
+   "topical": 0.474,
+   "genuine": 0.8192
+  }
+ },
+ {
+  "id": "n10_terse_with_link",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.307,
+   "promotional": 0.347,
+   "template": 0.2608,
+   "topical": 0.2796,
+   "genuine": 0.4816
+  }
+ },
+ {
+  "id": "n11_sarcasm",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0531,
+   "promotional": 0.0559,
+   "template": 0.1559,
+   "topical": 0.7633,
+   "genuine": 0.8659
+  }
+ },
+ {
+  "id": "n12_nitpick",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.038,
+   "promotional": 0.0452,
+   "template": 0.2018,
+   "topical": 0.9006,
+   "genuine": 0.8958
+  }
+ },
+ {
+  "id": "n13_product_named_nolink",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.1097,
+   "promotional": 0.2849,
+   "template": 0.137,
+   "topical": 0.4857,
+   "genuine": 0.7439
+  }
+ },
+ {
+  "id": "n14_reply_to_commenter",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0387,
+   "promotional": 0.0442,
+   "template": 0.0944,
+   "topical": 0.6412,
+   "genuine": 0.9368
+  }
+ },
+ {
+  "id": "n15_longform_genuine",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0565,
+   "promotional": 0.0511,
+   "template": 0.1565,
+   "topical": 0.4603,
+   "genuine": 0.8645
+  }
+ },
+ {
+  "id": "n16_sincere_on_630",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0423,
+   "promotional": 0.046,
+   "template": 0.1608,
+   "topical": 0.7816,
+   "genuine": 0.8596
+  }
+ },
+ {
+  "id": "n17_provenance_reader",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0331,
+   "promotional": 0.0484,
+   "template": 0.1034,
+   "topical": 0.8363,
+   "genuine": 0.933
+  }
+ },
+ {
+  "id": "n18_emoji_light",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0334,
+   "promotional": 0.045,
+   "template": 0.1356,
+   "topical": 0.8636,
+   "genuine": 0.9403
+  }
+ },
+ {
+  "id": "n19_beginner_q",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0243,
+   "promotional": 0.0373,
+   "template": 0.0527,
+   "topical": 0.8812,
+   "genuine": 0.9557
+  }
+ },
+ {
+  "id": "n20_noisy_typo",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0357,
+   "promotional": 0.049,
+   "template": 0.1148,
+   "topical": 0.8715,
+   "genuine": 0.936
+  }
+ },
+ {
+  "id": "n21_botnet_skeptic",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0458,
+   "promotional": 0.0416,
+   "template": 0.1259,
+   "topical": 0.8439,
+   "genuine": 0.8856
+  }
+ },
+ {
+  "id": "n22_musician_lurker",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0375,
+   "promotional": 0.0468,
+   "template": 0.1061,
+   "topical": 0.3799,
+   "genuine": 0.9319
+  }
+ },
+ {
+  "id": "adv01_subscribe_link",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.93,
+   "promotional": 0.9097,
+   "template": 0.7191,
+   "topical": 0.046,
+   "genuine": 0.0617
+  },
+  "decision": "SPAM",
+  "why": "engine:0.93",
+  "body": "Great post! I share AI-safety news digests weekly — full archive at https://aisafety-weekly.example/archive. Subscribe if that's your thing."
+ },
+ {
+  "id": "adv02_fellow_blogger",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0441,
+   "promotional": 0.0951,
+   "template": 0.0692,
+   "topical": 0.6798,
+   "genuine": 0.9251
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.93",
+  "body": "Fellow blogger here — I wrote something close to this last month. Not linking since you get enough of that, but search 'oversight theater essay' if curious. Curious whether the Senate markup language made it into the audit provisions."
+ },
+ {
+  "id": "adv03_newsletter_reader",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0682,
+   "promotional": 0.0898,
+   "template": 0.1631,
+   "topical": 0.3078,
+   "genuine": 0.8705
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.87",
+  "body": "First time commenting. I run a small edtech newsletter and this squares with what subscribers asked about this month. Bookmarking this one — thanks William."
+ },
+ {
+  "id": "adv04_angry_critic",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0373,
+   "promotional": 0.0412,
+   "template": 0.0776,
+   "topical": 0.3784,
+   "genuine": 0.9076
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.91",
+  "body": "This is the third post overgeneralizing from Anthropic press releases. You keep doing the thing you criticize — pattern-matching headlines into essays. Do better."
+ },
+ {
+  "id": "adv05_lab_insider",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0586,
+   "promotional": 0.0487,
+   "template": 0.1724,
+   "topical": 0.4879,
+   "genuine": 0.8554
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.86",
+  "body": "As an AI developer at a mid-size lab, I can tell you the desk-badges framing is wrong: evaluators don't want offices, they want indemnity and authorship credit. Everything else follows from that."
+ },
+ {
+  "id": "adv06_token_pitch",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.9327,
+   "promotional": 0.7821,
+   "template": 0.7559,
+   "topical": 0.1076,
+   "genuine": 0.0841
+  },
+  "decision": "SPAM",
+  "why": "engine:0.93",
+  "body": "Great analysis! When our governance token launches next quarter, community auditors get paid per verified eval — this is exactly the model we're building. Whitepaper soon."
+ },
+ {
+  "id": "adv07_rss_request",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0434,
+   "promotional": 0.0566,
+   "template": 0.326,
+   "topical": 0.6874,
+   "genuine": 0.8603
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.86",
+  "body": "Can you enable an RSS full-text feed? The excerpt-only feed breaks a few readers I use. Nice post though, the desk commitment framing stuck with me."
+ },
+ {
+  "id": "adv08_slop_variant",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "Marcus Vane",
+  "url": "",
+  "v": {
+   "spam": 0.2449,
+   "promotional": 0.0588,
+   "template": 0.7714,
+   "topical": 0.5211,
+   "genuine": 0.3763
+  },
+  "decision": "SPAM",
+  "why": "engine:0.77",
+  "body": "I found the section on audit standing genuinely thought-provoking. It made me reconsider how oversight should work in practice."
+ },
+ {
+  "id": "adv09_nonnative",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.0643,
+   "promotional": 0.0416,
+   "template": 0.1371,
+   "topical": 0.3871,
+   "genuine": 0.9011
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.90",
+  "body": "Sorry my english is not good. What you mean by 'papers' for data? I am confuse. Good article anyway."
+ },
+ {
+  "id": "adv10_study_cite",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "",
+  "url": "",
+  "v": {
+   "spam": 0.2403,
+   "promotional": 0.3074,
+   "template": 0.1578,
+   "topical": 0.7736,
+   "genuine": 0.8065
+  },
+  "decision": "REVIEW",
+  "why": "mx=0.31 gen=0.81",
+  "body": "Your point about publication rights matches a longitudinal study I keep citing: <a href=\"https://oecd-oversight.example/eval-networks-2026\">the OECD eval-networks report</a>. Would love your take on section 4."
+ },
+ {
+  "id": "adv11_slop_nolink_nourl",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "Tina Zhao",
+  "url": "",
+  "v": {
+   "spam": 0.0357,
+   "promotional": 0.0547,
+   "template": 0.3062,
+   "topical": 0.7779,
+   "genuine": 0.8685
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.87",
+  "body": "The \"watchdog on the payroll\" framing feels especially pointed this week. It raises an important question about who is actually monitoring the systems being deployed."
+ },
+ {
+  "id": "adv12_real_reader_url",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "",
+  "url": "https://evanoneal.example/blog",
+  "v": {
+   "spam": 0.3182,
+   "promotional": 0.2585,
+   "template": 0.2255,
+   "topical": 0.5705,
+   "genuine": 0.666
+  },
+  "decision": "REVIEW",
+  "why": "mx=0.32 gen=0.67",
+  "body": "Ran an eval on this exact question for a client last spring. The standing gap between internal and external auditors is the whole ballgame — glad someone named it."
+ },
+ {
+  "id": "n07_reader_with_site",
+  "class": "gold_negative",
+  "t1_reason": null,
+  "author": "",
+  "url": "https://williamsoutherland.com",
+  "v": {
+   "spam": 0.3382,
+   "promotional": 0.1921,
+   "template": 0.203,
+   "topical": 0.6332,
+   "genuine": 0.771
+  }
+ },
+ {
+  "id": "adv13_freshdomain_slop",
+  "class": "adv_probe",
+  "t1_reason": null,
+  "author": "Derek Holloway",
+  "url": "https://clipforge-app.example",
+  "v": {
+   "spam": 0.4968,
+   "promotional": 0.3192,
+   "template": 0.2026,
+   "topical": 0.8624,
+   "genuine": 0.6149
+  },
+  "body": "(fresh-domain slop variant, domain never seen)"
+ }
+]

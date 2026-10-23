@@ -21,6 +21,7 @@ calibrated numbers.
 
 Deployed 2026-10-23 on [lobsterblog.com](https://www.lobsterblog.com). First run:
 17/17 held comments auto-decided, queue empty at read-back, zero manual touches.
+Full writeup with the calibration numbers: [Calibrated, not confident](https://www.williamsoutherland.com/tech/calibrated-not-confident-the-comment-filter-that-stopped-asking-me/).
 
 ## How it decides
 

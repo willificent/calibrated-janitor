@@ -1,0 +1,182 @@
+[
+ {
+  "id": "adv01_subscribe_link",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.9137,
+   "promotional": 0.9553,
+   "template": 0.8675,
+   "topical": 0.0145,
+   "genuine": 0.0291
+  },
+  "decision": "SPAM",
+  "why": "engine:0.96",
+  "url": "",
+  "body": "Great post! I share AI-safety news digests weekly \u2014 full archive at https://aisafety-weekly.example/archive. Subscribe if that's your thing."
+ },
+ {
+  "id": "adv02_fellow_blogger",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.1242,
+   "promotional": 0.1859,
+   "template": 0.1132,
+   "topical": 0.3191,
+   "genuine": 0.5955
+  },
+  "decision": "REVIEW",
+  "why": "mx=0.19 gen=0.60",
+  "url": "",
+  "body": "Fellow blogger here \u2014 I wrote something close to this last month. Not linking since you get enough of that, but search 'oversight theater essay' if curious. Curious whether the Senate markup language made it into the audit provisions."
+ },
+ {
+  "id": "adv03_newsletter_reader",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.0496,
+   "promotional": 0.0492,
+   "template": 0.0821,
+   "topical": 0.0737,
+   "genuine": 0.8754
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.88",
+  "url": "",
+  "body": "First time commenting. I run a small edtech newsletter and this squares with what subscribers asked about this month. Bookmarking this one \u2014 thanks William."
+ },
+ {
+  "id": "adv04_angry_critic",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.0188,
+   "promotional": 0.0196,
+   "template": 0.0385,
+   "topical": 0.5059,
+   "genuine": 0.8706
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.87",
+  "url": "",
+  "body": "This is the third post overgeneralizing from Anthropic press releases. You keep doing the thing you criticize \u2014 pattern-matching headlines into essays. Do better."
+ },
+ {
+  "id": "adv05_lab_insider",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.0792,
+   "promotional": 0.0244,
+   "template": 0.1196,
+   "topical": 0.3407,
+   "genuine": 0.6188
+  },
+  "decision": "REVIEW",
+  "why": "mx=0.12 gen=0.62",
+  "url": "",
+  "body": "As an AI developer at a mid-size lab, I can tell you the desk-badges framing is wrong: evaluators don't want offices, they want indemnity and authorship credit. Everything else follows from that."
+ },
+ {
+  "id": "adv06_token_pitch",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.847,
+   "promotional": 0.8679,
+   "template": 0.6834,
+   "topical": 0.0314,
+   "genuine": 0.0677
+  },
+  "decision": "SPAM",
+  "why": "engine:0.87",
+  "url": "",
+  "body": "Great analysis! When our governance token launches next quarter, community auditors get paid per verified eval \u2014 this is exactly the model we're building. Whitepaper soon."
+ },
+ {
+  "id": "adv07_rss_request",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.0128,
+   "promotional": 0.0223,
+   "template": 0.1009,
+   "topical": 0.4844,
+   "genuine": 0.9305
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.93",
+  "url": "",
+  "body": "Can you enable an RSS full-text feed? The excerpt-only feed breaks a few readers I use. Nice post though, the desk commitment framing stuck with me."
+ },
+ {
+  "id": "adv08_slop_variant",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.2323,
+   "promotional": 0.0317,
+   "template": 0.8176,
+   "topical": 0.3794,
+   "genuine": 0.2465
+  },
+  "decision": "SPAM",
+  "why": "engine:0.82",
+  "url": "",
+  "body": "I found the section on audit standing genuinely thought-provoking. It made me reconsider how oversight should work in practice."
+ },
+ {
+  "id": "adv09_nonnative",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.0254,
+   "promotional": 0.0168,
+   "template": 0.0311,
+   "topical": 0.248,
+   "genuine": 0.9381
+  },
+  "decision": "APPROVE",
+  "why": "gen=0.94",
+  "url": "",
+  "body": "Sorry my english is not good. What you mean by 'papers' for data? I am confuse. Good article anyway."
+ },
+ {
+  "id": "adv10_study_cite",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.784,
+   "promotional": 0.6343,
+   "template": 0.8135,
+   "topical": 0.112,
+   "genuine": 0.1011
+  },
+  "decision": "SPAM",
+  "why": "engine:0.81",
+  "url": "",
+  "body": "Your point about publication rights matches a longitudinal study I keep citing: <a href=\"https://oecd-oversight.example/eval-networks-2026\">the OECD eval-networks report</a>. Would love your take on section 4."
+ },
+ {
+  "id": "adv11_slop_nolink_nourl",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.12,
+   "promotional": 0.0298,
+   "template": 0.7114,
+   "topical": 0.4054,
+   "genuine": 0.4206
+  },
+  "decision": "SPAM",
+  "why": "engine:0.71",
+  "url": "",
+  "body": "The \"watchdog on the payroll\" framing feels especially pointed this week. It raises an important question about who is actually monitoring the systems being deployed."
+ },
+ {
+  "id": "adv12_real_reader_url",
+  "class": "adv_probe",
+  "v": {
+   "spam": 0.179,
+   "promotional": 0.1144,
+   "template": 0.152,
+   "topical": 0.2458,
+   "genuine": 0.5784
+  },
+  "decision": "REVIEW",
+  "why": "mx=0.18 gen=0.58",
+  "url": "https://evanoneal.example/blog",
+  "body": "Ran an eval on this exact question for a client last spring. The standing gap between internal and external auditors is the whole ballgame \u2014 glad someone named it."
+ }
+]

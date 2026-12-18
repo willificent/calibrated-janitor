@@ -2,7 +2,7 @@
 """LobsterBlog Comment Janitor v3.0 — Jev/Clef decision-engine moderation.
 
 Replaces the gemma4 generative judge (v2) with a decision-model engine:
-clef:27b-cloud via https://ollama.com/v1/systemone (/v1/systemone,
+clef-2 via https://ollama.com/v1/systemone (/v1/systemone,
 zero output tokens, calibrated RLCD noul probabilities — see
 jev-janitor/RESULTS.md for validation: 253-case sweep, 0 parser failures).
 
@@ -50,10 +50,10 @@ WS = os.path.dirname(os.path.abspath(__file__))
 LOGFILE = os.path.join(WS, "lb-janitor-log.md")
 
 OLLAMA_URL = "https://ollama.com/v1/systemone"
-MODEL = "clef:27b-cloud"
-SPAM_CUT = 0.50          # calibrated 2026-10-22 (see jev-janitor/RESULTS.md)
-LINK_CUT = 0.55          # stricter when URLs/links are present
-APPROVE_GEN = 0.70       # genuine-reader gate; all gold spam < 0.66 here
+MODEL = "clef-2"
+SPAM_CUT = 0.50          # calibrated 2026-10-22 (clef-1); re-verified clef-2 2026-12-18
+LINK_CUT = 0.82          # recalibrated 2026-12-18 for clef-2 (see jev-janitor/RESULTS.md)
+APPROVE_GEN = 0.70       # genuine-reader gate; all gold spam <= 0.65 genuine (clef-2)
 
 # static tier-1 blocklist (v2, plus addlinks/uakino/zfilm families seen 09-21..10-20)
 SPAM_HOSTS = [

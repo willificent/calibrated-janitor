@@ -3,6 +3,7 @@
 **Date:** 2026-10-22/23 (America/Chicago)
 **Engine:** clef:27b-cloud (Cloudflare decision model — the "Jev"-family
 article William sent 10-19 — via https://ollama.com/v1/systemone)
+**Engine update 2026-12-18:** production gate now runs `clef-2` (Cloudflare, Qwen4-35B-A3B base). Numbers below were measured on `clef:27b-cloud` unless noted.
 **Author:** Telson, from William's request: no human in the loop on comment
 moderation; replace self-reported gemma4 confidence with calibrated
 decision-model probabilities; derive the auto-accept cutoff from data.
@@ -122,3 +123,32 @@ step (0 tokens). Model cost effectively ~10 engine passes/day.
 When the first real human comments land (approved > 0), their vectors can
 replace/augment the constructed negatives and tighted approve-gate calibration.
 Flywheel (from v2, kept): approved commenters never moderate again.
+
+## clef-2 recalibration (2026-12-18)
+
+**Engine:** clef-2 (Cloudflare decision model, Qwen4-35B-A3B base; direct-call slug
+`clef-2` on https://ollama.com/v1/systemone).
+**Sweep:** 254-case corpus fully re-scored via `sweep_clef2.py` (6 worker threads, 40s,
+0 errors) -> `scored-clef2.json`; original clef-1 vectors stay in `scored.json`.
+12 adversarial probes re-run -> `adv-probes-clef2.json`.
+
+| metric | clef:27b-cloud (cut 0.50/0.55) | clef-2 (cut 0.50/0.55) | clef-2 (cut 0.50/0.82) |
+|---|---:|---:|---:|
+| slop spam caught (with host memory) | 36/36 | 36/36 | 36/36 |
+| slop spam, engine alone | 35/36 | 29/36 | 12/36 |
+| mech spam (tier-1) | 179/179 | 179/179 | 179/179 |
+| false positives on 22 negatives | 0/22 | 1/22 | 0/22 |
+| negatives auto-approved | 21/22 | 16/22 | 16/22 |
+| adversarial false SPAM (genuine probes) | 0/12 | 1/12 (adv10 study-cite) | 0/12 |
+
+**Threshold change:** `LINK_CUT` 0.55 -> **0.82**. Worst genuine-with-link score on the
+anti-spam channels is 0.81 (adv10 study-cite link; negative n10_terse_with_link 0.78);
+lowest engine-caught slop spam is 0.86 (id 1062). 0.82 sits in the gap. Slop recall
+stays 36/36 because 27/36 are host-memory kills at zero token cost. `SPAM_CUT` stays
+0.50 (worst link-free negative 0.45) and `APPROVE_GEN` stays 0.70 (all gold spam <=
+0.65 genuine; 16/22 negatives approve, 6 REVIEW).
+
+**Read:** clef-2 is softer than clef-1 on the slop-spam family (median anti-spam max
+0.72 vs 0.94) and scores link-bearing genuine comments higher, so it produces more
+REVIEW digest lines and fewer auto-approvals; no false SPAM once LINK_CUT is 0.82.
+It also catches one designed-spam probe clef-1 approved (adv11 slop-nolink).

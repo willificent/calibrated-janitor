@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sweep the calibration corpus through clef:27b-cloud via /v1/systemone.
+"""Sweep the calibration corpus through clef-2 via /v1/systemone.
 Five noul questions per case, one pass each. Produces results.json for
 threshold analysis. Resumable via scored.json.
 """
@@ -11,7 +11,7 @@ for line in open(os.path.expanduser("~/.hermes/.env")):
     if line.startswith("OLLAMA_API_KEY="):
         KEY = line.strip().split("=",1)[1]
 OLLAMA_URL = "https://ollama.com/v1/systemone"
-MODEL = "clef:27b-cloud"
+MODEL = "clef-2"
 
 Q = {
  "spam": {"type":"noul","instructions":"Probability this blog comment is spam rather than a genuine human reader comment.",

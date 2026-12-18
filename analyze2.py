@@ -13,7 +13,7 @@ for line in open(os.path.expanduser("~/.hermes/.env")):
 SPAM_CH = ["spam","promotional","template"]
 
 def decide(state, questions):
-    body = {"model":"clef:27b-cloud","state":state,"questions":questions}
+    body = {"model":"clef-2","state":state,"questions":questions}
     req = urllib.request.Request("https://ollama.com/v1/systemone",
         data=json.dumps(body).encode(),
         headers={"Content-Type":"application/json","Authorization":f"Bearer {KEY}"})

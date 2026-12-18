@@ -31,7 +31,8 @@ Full writeup with the calibration numbers: [Calibrated, not confident](https://w
                                                      queue; domain-family match requires engine
                                                      corroboration, else review)
 3. decision engine (5 noul answers) -> vector      (~0.5s, 0 output tokens)
-     max(spam, promotional, template) >= 0.50      -> SPAM   (0.55 when a link is present)
+     max(spam, promotional, template) >= 0.50      -> SPAM   (0.82 when a link is present;
+                                                              recalibrated for clef-2, 12-18)
      genuine >= 0.70                               -> APPROVE  (starts the approved-flywheel)
      else                                          -> hold + daily digest line
 4. engine unreachable               -> fail CLOSED: items stay in hold, human alerted
@@ -48,8 +49,8 @@ Doctrine behind the shape:
   criteria as category semantics. Same structural lesson as zero-shot classification:
   the decision space is declared, not described.
 - **Approve gate on `genuine >= 0.70` is closed to spam by construction:** every gold
-  spam case measured <= 0.66 `genuine`. The gate and the spam cut are opposite faces of
-  the same calibration.
+  spam case measured <= 0.65 `genuine` (clef-2; 0.66 on clef-1). The gate and the spam
+  cut are opposite faces of the same calibration.
 
 ## Calibration (why the numbers are trustworthy)
 
@@ -78,6 +79,33 @@ launch), so the negative distribution must be written deliberately — disagreem
 phrasing, terse one-liners, sarcasm, nitpicks, a reader with their own site URL, a
 genuine author who links out — then scored and protected by the gate.
 
+## Engine update: clef-2 (2026-12-18)
+
+Cloudflare released **clef-2** (decision model on a Qwen4-35B-A3B base, same
+`/v1/systemone` API; direct-call slug `clef-2`), so the gate moved from
+`clef:27b-cloud` to `clef-2` and the full 254-case corpus plus the 12 adversarial
+probes were re-scored (`scored-clef2.json`, `adv-probes-clef2.json`; the original
+clef-1 vectors remain in `scored.json`).
+
+| metric | clef:27b-cloud (10-22) | clef-2 (12-18) |
+|---|---|---|
+| cutoff (link / no link) | 0.55 / 0.50 | **0.82** / 0.50 |
+| slop spam caught (with host memory) | 36/36 | 36/36 |
+| slop spam caught by engine alone | 35/36 | 12/36 (rest are host-memory kills) |
+| false positives on 22 genuine negatives | 0/22 | 0/22 (1 at the old 0.55 cut) |
+| genuine negatives auto-approved | 21/22 | 16/22 (6 REVIEW, fail-closed) |
+| adversarial: designed-spam caught / genuine false-SPAM | 3/4 / 0 | 4/4 / 0 |
+
+**What changed and why.** clef-2 is less extreme on the slop-spam pattern (median
+anti-spam max 0.72 vs 0.94), so the old 0.55 link cutoff lets one genuine
+link-bearing comment through as SPAM (0.78). Genuine link-bearing probes top out at
+0.81 while the lowest engine-caught slop spam is 0.86 — **LINK_CUT 0.82** sits in the
+gap, and slop recall stays 36/36 because 27/36 are host-memory kills at zero token
+cost. The no-link cutoff (0.50) and the approve gate (genuine >= 0.70; all gold spam
+<= 0.65) are unchanged. Net effect: a handful more REVIEW digest lines, zero false
+SPAMs. A full re-sweep runs in ~40s with the parallel sweep script
+(`sweep_clef2.py` in the workspace; `sweep.py` here uses the same five questions).
+
 ## Files
 
 | File | What |
@@ -85,8 +113,10 @@ genuine author who links out — then scored and protected by the gate.
 | `lb-comment-janitor.py` | production pipeline: tier-1 rules, host memory, engine client, decision function, WP REST actions |
 | `build_corpus.py` | rebuilds `corpus.json` from the WP spam/hold queues + constructed negatives |
 | `sweep.py` | scores the corpus through the decision engine (resumable) |
+| `sweep_clef2.py` | parallel clef-2 re-sweep (6 workers, 40s for 254 cases; writes `scored-clef2.json`) |
 | `analyze.py`, `analyze2.py` | threshold sweeps, class-separation gaps, adversarial probes |
-| `corpus.json`, `scored.json` | the calibration dataset and its vectors |
+| `corpus.json`, `scored.json` | the calibration dataset and its clef-1 vectors (2026-10-22) |
+| `scored-clef2.json`, `adv-probes-clef2.json` | clef-2 re-sweep vectors + adversarial probe results (2026-12-18) |
 | `cron/lb-janitor-cron.sh` | daily-cron wrapper: silent when clean, alerts only when review/failure |
 | `docs/RESULTS.md` | full calibration record and first-run report |
 
@@ -103,7 +133,7 @@ MM_JANITOR_WEBHOOK="..."                # optional: Mattermost webhook for diges
 ```
 
 The engine endpoint is OpenAI-style decision-model API: `POST /v1/systemone` with
-`{"model": "clef:27b-cloud", "state": <comment>, "questions": <schema>}`. Any
+`{"model": "clef-2", "state": <comment>, "questions": <schema>}`. Any
 deployment of the same decision-model interface should work (the schema in this repo
 uses `noul` yes/no questions; the endpoint reports per-question probability in one
 non-generative pass).

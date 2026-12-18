@@ -103,8 +103,8 @@ link-bearing comment through as SPAM (0.78). Genuine link-bearing probes top out
 gap, and slop recall stays 36/36 because 27/36 are host-memory kills at zero token
 cost. The no-link cutoff (0.50) and the approve gate (genuine >= 0.70; all gold spam
 <= 0.65) are unchanged. Net effect: a handful more REVIEW digest lines, zero false
-SPAMs. A full re-sweep runs in ~40s with the parallel sweep script
-(`sweep_clef2.py` in the workspace; `sweep.py` here uses the same five questions).
+SPAMs. A full re-sweep runs in ~40s with the parallel script in this repo
+(`sweep_clef2.py`, 6 workers; `sweep.py` uses the same five questions sequentially).
 
 ## Files
 
